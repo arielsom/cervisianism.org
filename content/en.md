@@ -1,8 +1,6 @@
-# Cervisianism HQ
+# Cervisianism HQ - Home of Cervisianism
 
-<em lang="la">Tene cervisiam meam</em>
-
-Home of Cervisianism
+![Tene cervisiam meam](crest.webp){width=120px}
 
 ---
 

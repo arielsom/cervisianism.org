@@ -1,8 +1,5 @@
-# CERVISIANISM HQ
-
-<em lang="la">Tene cervisiam meam</em>
-
-Le berceau du cervisianisme
+# CERVISIANISM HQ - Le berceau du cervisianisme
+![Tene cervisiam meam](crest.webp){width=120px}
 
 ---
 
