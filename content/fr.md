@@ -1,5 +1,9 @@
-# CERVISIANISM HQ - Le berceau du cervisianisme
-![Tene cervisiam meam](crest.webp){width=120px}
+# CERVISIANISM HQ
+Le berceau du cervisianisme
+
+![Blason du cervisianisme](crest.webp){width=120px}
+
+*Tene cervisiam meam*
 
 ---
 

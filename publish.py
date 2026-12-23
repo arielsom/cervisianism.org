@@ -9,7 +9,7 @@ import subprocess
 from html import escape
 
 ROOT = Path(__file__).resolve().parent
-READER = 'markdown-smart-auto_identifiers-yaml_metadata_block'
+READER = 'markdown-smart-auto_identifiers-yaml_metadata_block-implicit_figures'
 
 
 def pandoc(args, data):
