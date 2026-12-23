@@ -1,9 +1,15 @@
+<center>
+
 # CERVISIANISM HQ
+
+
 Le berceau du cervisianisme
 
-![Blason du cervisianisme](crest.webp){width=120px}
+![Blason du cervisianisme](crest.webp){width=160px}
 
 *Tene cervisiam meam*
+
+</center>
 
 ---
 

@@ -1,9 +1,13 @@
+<center>
+
 # Cervisianism HQ
 Home of Cervisianism
 
-![Crest of Cervisianism](crest.webp){width=120px}
+![Crest of Cervisianism](crest.webp){width=160px}
 
 *Tene cervisiam meam*
+
+</center>
 
 ---
 
