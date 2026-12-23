@@ -8,20 +8,30 @@ Home of Cervisianism
 
 **1. The future.**
 
-Normal just hopes we won't screw up the present. We have bigger plans.
+Normal just hopes we won't screw up what we have now. We think we're stuck in the dark ages. And we're hacking our way out.
 
 **2. The mind.**
 
-Normal has an electric guitar and plays it like it's 1955. We want to play rock'n'roll.
+It's the instrument through which we experience existence. Normal engineers his life. We engineer the instrument too.
 
 **3. The connection between 1 and 2.**
 
-Normal doesn't see one. We think that playing rock'n'roll with our minds not only makes life way better, but also radically changes what we want. Changing what we want changes what we become. And at scale, that changes Normal, and the future.
+It turns out that engineering our minds radically changes what we want. Changing what we want changes what we become. Scale that up and you're engineering the future.
+
+**4. Why?**
+
+Sounds like a lot of work. Why not just go on holiday like Normal?
+
+Well, let me ask you this: would you rather be comfortable or would you rather feel alive?
+
+We know our answer.
+
+**5. And now...**
 
 So, to all the doomers, and to all those who think we're stuck with today's Normal: hold my beer.
 
 ---
 
-<a href="spring.ogg" download>I prefer elevator music.</a>
+[Is the smooth jazz cruise ultra all-inclusive?](https://www.youtube.com/watch?v=QN2RnjFHmNY)
 
 [Let's rock!](projects.html)

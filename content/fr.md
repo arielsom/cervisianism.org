@@ -8,20 +8,30 @@ Le berceau du cervisianisme
 
 **1. L'avenir.**
 
-Normal espère juste qu'on ne va pas foutre en l'air le présent. Nous, on a de plus grands projets.
+Normal espère juste qu'on ne va pas foutre en l'air ce qu'on a aujourd'hui. Nous, on pense qu'on est coincés au Moyen Âge. Et on se taille un chemin vers la sortie.
 
 **2. L'esprit.**
 
-Normal a une guitare électrique et en joue comme si on était en 1955. Nous, on veut jouer du rock'n'roll.
+C'est l'instrument à travers lequel on fait l'expérience de la vie. Normal cherche à transformer sa vie. Nous, on transforme aussi l'instrument lui-même.
 
 **3. Le lien entre 1 et 2.**
 
-Normal n'en voit pas. Nous, on pense que jouer du rock'n'roll avec notre esprit, non seulement ça rend la vie bien meilleure, mais ça change aussi radicalement ce dont on a envie. Changer ce dont on a envie change ce qu'on devient. Et à grande échelle, ça change Normal, et l'avenir.
+Il se trouve que transformer notre esprit change radicalement ce dont on a envie. Changer ce dont on a envie change ce qu'on devient. Fais ça à grande échelle et tu façonnes l'avenir.
+
+**4. Pourquoi?**
+
+Ça a l'air de demander pas mal de boulot. Pourquoi ne pas simplement partir en vacances comme Normal ?
+
+Eh bien, à notre tour de vous poser une question : Vous préférez être confortable, ou vous sentir vivant ?
+
+Nous, on connaît notre réponse.
+
+**5. En conclusion...**
 
 Alors, à tous les prophètes de malheur, et à tous ceux qui pensent qu'on est condamnés au Normal d'aujourd'hui : tiens ma bière.
 
 ---
 
-<a href="spring.ogg" download>Je préfère la musique d'ascenseur.</a>
+[La croisière smooth jazz, c'est en ultra all-inclusive?](https://www.youtube.com/watch?v=QN2RnjFHmNY)
 
 [Let's rock!](projects.html){lang=en}
