@@ -1,0 +1,18 @@
+[
+  {
+    "source": "content/en.md",
+    "output": "en.html",
+    "lang": "en",
+    "other": "fr",
+    "label": "Français",
+    "title": "Cervisianism HQ"
+  },
+  {
+    "source": "content/fr.md",
+    "output": "fr.html",
+    "lang": "fr",
+    "other": "en",
+    "label": "English",
+    "title": "CERVISIANISM HQ"
+  }
+]
