@@ -23,7 +23,7 @@ C'est l'instrument à travers lequel on fait l'expérience de la vie. Normal che
 
 **3. Le lien entre 1 et 2.**
 
-Il se trouve que transformer notre esprit change radicalement ce dont on a envie. Changer ce dont on a envie change ce qu'on devient. Fais ça à grande échelle et tu façonnes l'avenir.
+Il se trouve que transformer notre esprit change radicalement ce dont on a envie. Changer ce dont on a envie change ce qu'on devient. A grande échelle, ça change Normal. Et avec ça, l'avenir.
 
 **4. Pourquoi?**
 

@@ -21,7 +21,7 @@ It's the instrument through which we experience existence. Normal engineers his 
 
 **3. The connection between 1 and 2.**
 
-It turns out that engineering our minds radically changes what we want. Changing what we want changes what we become. Scale that up and you're engineering the future.
+It turns out that engineering our minds radically changes what we want. Changing what we want changes what we become. Scale that up and you're changing Normal. And with that, the future.
 
 **4. Why?**
 
