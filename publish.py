@@ -50,22 +50,97 @@ def render(doc, fmt):
     return pandoc(['-f', 'json', '-t', fmt, '--wrap=none'], json.dumps(doc))
 
 
-def website(destination):
-    template = Template((ROOT / 'templates/page.html').read_text(encoding='utf-8'))
+LANGUAGES = {
+    'en': 'English',
+    'fr': 'Français',
+}
+
+
+def discover_pages():
+    content = ROOT / 'content'
     pages = {}
-    manifest = json.loads((ROOT / 'publications/website.json').read_text(encoding='utf-8'))
-    for page in manifest:
-        lang, other, label, title = (page[k] for k in ('lang', 'other', 'label', 'title'))
-        body = render(assemble(ROOT / page['source']), 'html5')
-        pages[page['output']] = template.substitute(lang=lang, other=other,
-            label=label, title=escape(title), content=body.rstrip())
-    destination.mkdir(parents=True, exist_ok=True)
-    for name, html in pages.items():
-        (destination / name).write_text(html, encoding='utf-8')
+
+    for source in sorted(content.rglob('*.md')):
+        relative = source.relative_to(content)
+        parts = source.stem.rsplit('.', 1)
+
+        if len(parts) != 2:
+            continue
+
+        name, lang = parts
+
+        if lang not in LANGUAGES:
+            continue
+
+        slug = relative.parent
+
+        if name != 'README':
+            slug = slug / name
+
+        key = (lang, slug.as_posix())
+
+        if key in pages:
+            raise ValueError(f'Duplicate page: {key}')
+
+        pages[key] = source
+
+    return pages
+
+
+def page_url(lang, slug):
+    if slug == '.':
+        return f'/{lang}/'
+    return f'/{lang}/{slug}/'
+
+
+def website(destination):
+    template = Template(
+        (ROOT / 'templates/page.html').read_text(encoding='utf-8')
+    )
+
+    pages = discover_pages()
+
+    for (lang, slug), source in pages.items():
+        doc = assemble(source)
+        body = render(doc, 'html5')
+
+        match = re.search(r'<h1[^>]*>(.*?)</h1>', body, re.DOTALL)
+        title = match.group(1) if match else source.stem
+        title = re.sub(r'<[^>]+>', '', title)
+
+        links = []
+
+        for other, label in LANGUAGES.items():
+            if other != lang and (other, slug) in pages:
+                url = page_url(other, slug)
+                links.append(
+                    f'<a href="{url}" lang="{other}">{label}</a>'
+                )
+
+        language_switch = (
+            '<hr>\n<p>' + ' | '.join(links) + '</p>'
+            if links else ''
+        )
+
+        output = destination / lang / slug / 'index.html'
+        output.parent.mkdir(parents=True, exist_ok=True)
+
+        html = template.substitute(
+            lang=lang,
+            title=title,
+            content=body.rstrip(),
+            language_switch=language_switch,
+        )
+
+        output.write_text(html, encoding='utf-8')
+        print(f'Published: {page_url(lang, slug)}')
+
     for asset in (ROOT / 'static').iterdir():
         if asset.is_file():
             shutil.copyfile(asset, destination / asset.name)
+
     print(f'Website generated: {destination}')
+
 
 
 def main():
