@@ -93,21 +93,97 @@ def page_url(lang, slug):
     return f'/{lang}/{slug}/'
 
 
+def add_parent_pages(pages):
+    """Create implicit index pages for missing ancestors."""
+    for lang, slug in list(pages):
+        for parent in Path(slug).parents:
+            pages.setdefault((lang, parent.as_posix()), None)
+
+    return pages
+
+
+def default_title(slug):
+    return Path(slug).name.replace('-', ' ').capitalize()
+
+
+def page_link(lang, slug, title):
+    url = escape(page_url(lang, slug), quote=True)
+    return f'<a href="{url}">{escape(title)}</a>'
+
+
+def breadcrumbs(lang, slug, titles):
+    if slug == '.':
+        return ''
+
+    ancestors = reversed(list(Path(slug).parents))
+    links = []
+
+    for parent in ancestors:
+        parent = parent.as_posix()
+        label = titles[lang, parent]
+        links.append(page_link(lang, parent, label))
+
+    links.append(escape(titles[lang, slug]))
+
+    return '<nav>' + ' / '.join(links) + '</nav>\n<hr>'
+
+
+def child_navigation(lang, slug, titles):
+    children = [
+        (child, title)
+        for (language, child), title in titles.items()
+        if language == lang
+        and child != slug
+        and Path(child).parent.as_posix() == slug
+    ]
+
+    if not children:
+        return ''
+
+    children.sort(key=lambda item: item[1].casefold())
+
+    items = [
+        f'<li>{page_link(lang, child, title)}</li>'
+        for child, title in children
+    ]
+
+    return '<ul>\n' + '\n'.join(items) + '\n</ul>'
+
+
 def website(destination):
+    from html import unescape
+
     template = Template(
         (ROOT / 'templates/page.html').read_text(encoding='utf-8')
     )
 
-    pages = discover_pages()
+    pages = add_parent_pages(discover_pages())
+    titles = {}
+    bodies = {}
 
-    for (lang, slug), source in pages.items():
-        doc = assemble(source)
-        body = render(doc, 'html5')
+    # Render content and collect titles.
+    for key, source in pages.items():
+        lang, slug = key
 
-        match = re.search(r'<h1[^>]*>(.*?)</h1>', body, re.DOTALL)
-        title = match.group(1) if match else source.stem
-        title = re.sub(r'<[^>]+>', '', title)
+        if source is None:
+            title = default_title(slug)
+            body = f'<h1>{escape(title)}</h1>'
+        else:
+            doc = assemble(source)
+            body = render(doc, 'html5')
 
+            match = re.search(
+                r'<h1[^>]*>(.*?)</h1>', body, re.DOTALL
+            )
+
+            title = match.group(1) if match else default_title(slug)
+            title = unescape(re.sub(r'<[^>]+>', '', title))
+
+        titles[key] = title
+        bodies[key] = body.rstrip()
+
+    # Generate navigation and publish.
+    for lang, slug in sorted(pages):
         links = []
 
         for other, label in LANGUAGES.items():
@@ -127,8 +203,10 @@ def website(destination):
 
         html = template.substitute(
             lang=lang,
-            title=title,
-            content=body.rstrip(),
+            title=escape(titles[lang, slug]),
+            breadcrumbs=breadcrumbs(lang, slug, titles),
+            content=bodies[lang, slug],
+            children=child_navigation(lang, slug, titles),
             language_switch=language_switch,
         )
 
@@ -140,7 +218,6 @@ def website(destination):
             shutil.copyfile(asset, destination / asset.name)
 
     print(f'Website generated: {destination}')
-
 
 
 def main():
