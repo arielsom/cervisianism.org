@@ -22,6 +22,9 @@ This was your first lesson.
 
 Turn the page.
 
+::: {.table-of-contents}
+:::
+
 ## Introduction
 
 **This book aims to help you relieve stress-related pain by learning new ways of working with your mind.**
@@ -62,21 +65,29 @@ Now try to move your ears.
 
 *The lesson continues with an optional demonstration. If you don’t have someone who can do the demonstration described below, skip the demonstration and continue with Wiping.*
 
-DEMONSTRATION
+::: {.demonstration}
 
 ### Optional Demonstration
 
-**Summary:** Experience a touchless massage performed by an experienced practitioner and observe what you notice.
+#### Summary
+
+Experience a touchless massage performed by an experienced practitioner and observe what you notice.
 
 If you know someone who can perform this, try it. This can be either a 5-minute touchless massage for demonstration purposes, or a full massage that can last one hour or more.
 
 The purpose is simply to expose you to what you will be experimenting with later on.
 
-**What to expect:** People report warmth, tingling, pressure, or movement. When the practitioner works above the head or below the feet, some people report a sensation of their head or feet stretching toward the practitioner's hands. Some people report significant relief from stress-related pain after a full massage. Note that sensitivity during the demonstration is not needed for relief afterwards.
+#### What to expect
 
-**Troubleshooting:**
+ People report warmth, tingling, pressure, or movement. When the practitioner works above the head or below the feet, some people report a sensation of their head or feet stretching toward the practitioner's hands. Some people report significant relief from stress-related pain after a full massage. Note that sensitivity during the demonstration is not needed for relief afterwards.
 
-**You're not sure whether you can feel what the practitioner is doing.** Ask them to alternate between working and pausing without telling you when they switch. See whether you can tell the difference.
+#### Troubleshooting
+
+##### You're not sure whether you can feel what the practitioner is doing.
+
+Ask them to alternate between working and pausing without telling you when they switch. See whether you can tell the difference.
+
+:::
 
 {{include:3 ../../technology/techniques/wiping.en.md}}
 
@@ -226,7 +237,7 @@ I found the techniques so useful, and their implications so interesting, that I 
 
 If taking notes doesn't distract you from the techniques themselves, they can be very useful. Everyone responds differently to the techniques. Record which one you tried, when you tried it, what happened, and anything else that seems relevant, including the circumstances in which you practiced. Over time, your notes will help you discover which techniques work for you, under which circumstances, and with what results. They will also help you understand your own mind more clearly.
 
-{{include:2 ../../technology/methodology/building-a-practice.en.md}}
+{{include:2 ../../technology/methodology/building-a-practice.en.md | Appendix – Building a Practice}}
 
 ## Appendix – Supporting Your Practice
 

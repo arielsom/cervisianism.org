@@ -18,6 +18,10 @@ Some people report a general feeling of lightness or reduced tension after sweep
 
 ## Troubleshooting
 
-**You don't notice any subtle sensations.** Don't force it. Return to Recognizing Subtle Sensations and try Sweeping again later. You can also continue using the techniques from earlier lessons without learning this one.
+### You don't notice any subtle sensations.
 
-**You can't tell whether you're moving your attention or moving the subtle matter itself.** Your attention can move almost instantaneously from one part of your body to another. What you experience as subtle matter may seem to move more slowly. Try moving only your attention first, then try moving the subtle matter. Compare the two experiences. If you still can't tell the difference, return to Recognizing Subtle Sensations and try Sweeping again later.
+Don't force it. Return to Recognizing Subtle Sensations and try Sweeping again later. You can also continue using the techniques from earlier lessons without learning this one.
+
+### You can't tell whether you're moving your attention or moving the subtle matter itself.
+
+Your attention can move almost instantaneously from one part of your body to another. What you experience as subtle matter may seem to move more slowly. Try moving only your attention first, then try moving the subtle matter. Compare the two experiences. If you still can't tell the difference, return to Recognizing Subtle Sensations and try Sweeping again later.

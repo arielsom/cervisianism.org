@@ -51,6 +51,7 @@ def assemble(path, base=1, stack=()):
                 )
 
                 if text.startswith('{{include:'):
+                    
                     match = re.fullmatch(
                         r'\{\{include:([1-6]) (.+)\}\}', text
                     )
@@ -60,14 +61,45 @@ def assemble(path, base=1, stack=()):
                             f'Invalid inclusion in {path}: {text}'
                         )
 
+                    filename, separator, title = (
+                        match[2].partition(' | ')
+                    )
+
+                    child_path = (
+                        path.parent / filename.strip()
+                    ).resolve()
+
                     child_base = base + int(match[1]) - 1
+
                     child = assemble(
-                        path.parent / match[2],
+                        child_path,
                         child_base,
                         (*stack, path)
                     )
 
-                    asset_type = (path.parent / match[2]).parent.name
+                    if separator:
+                        heading = next(
+                            (
+                                b for b in child['blocks']
+                                if b['t'] == 'Header'
+                            ),
+                            None
+                        )
+
+                        if heading is None or not title.strip():
+                            raise ValueError(
+                                f'Invalid title override: {text}'
+                            )
+
+                        heading['c'][2] = [
+                            {'t': 'Str', 'c': word}
+                            if i % 2 == 0 else {'t': 'Space'}
+                            for i, word in enumerate(
+                                re.split(r'(\s+)', title.strip())
+                            )
+                        ]
+
+                    asset_type = child_path.parent.name
 
                     blocks.append({
                         't': 'Div',
@@ -76,7 +108,9 @@ def assemble(path, base=1, stack=()):
                             child['blocks']
                         ]
                     })
+
                     continue
+
 
         blocks.append(block)
 
@@ -275,13 +309,18 @@ def main():
         assembled = assemble(args.source)
         args.output.parent.mkdir(parents=True, exist_ok=True)
         options = ['-f', 'json', '-o', str(args.output)]
-        if args.output.suffix.lower() == '.pdf':
+        if args.output.suffix.lower() in ('.pdf', '.tex'):
             options += [
                 '--pdf-engine', args.pdf_engine,
                 '--lua-filter', str(ROOT / 'filters/pdf.lua'),
                 '--include-in-header',
                 str(ROOT / 'templates/pdf-header.tex'),
-            ]            
+                '-V', 'papersize=a4',
+                '-V', 'geometry:margin=25mm',
+                '-V', 'fontsize=11pt',
+                '-V', 'linestretch=1.1',
+            ]
+                         
         subprocess.run(['pandoc', *options], input=json.dumps(assembled),
                        encoding='utf-8', check=True)
 

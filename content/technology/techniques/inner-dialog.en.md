@@ -22,6 +22,10 @@ Some people receive responses in the form of words, impressions, emotions, bodil
 
 ## Troubleshooting
 
-**It feels like you're being ignored.** Try treating the silence as though you were dealing with a person who refuses to speak to you, for unspecified reasons. Try to find out why. Make it clear that you would like to listen. Do what you reasonably can to establish a dialog, as you would with a person who does not want to speak with you. For example, you might find that you should apologize for having ignored them until now. You can also try sending that part of yourself affection or love. It may help to wait a few days between attempts.
+### It feels like you're being ignored.
 
-**You get a response but don't know whether you produced it consciously.** You don't need to decide immediately. Treat the response as a hypothesis, just as you would with Dowsing. Notice whether unexpected responses emerge, whether they become more consistent with practice, and whether acting on them produces useful results.
+Try treating the silence as though you were dealing with a person who refuses to speak to you, for unspecified reasons. Try to find out why. Make it clear that you would like to listen. Do what you reasonably can to establish a dialog, as you would with a person who does not want to speak with you. For example, you might find that you should apologize for having ignored them until now. You can also try sending that part of yourself affection or love. It may help to wait a few days between attempts.
+
+### You get a response but don't know whether you produced it consciously.
+
+You don't need to decide immediately. Treat the response as a hypothesis, just as you would with Dowsing. Notice whether unexpected responses emerge, whether they become more consistent with practice, and whether acting on them produces useful results.

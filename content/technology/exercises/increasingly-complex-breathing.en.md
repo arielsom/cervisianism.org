@@ -28,10 +28,18 @@ You may find that your breathing gradually becomes slower and that you feel more
 
 ## Troubleshooting
 
-**You can't feel your heartbeat.** Don't strain to find it. Continue with the earlier steps or try again another time.
+### You can't feel your heartbeat.
 
-**You lose track of the count or your heartbeat.** Simply start again. Keeping track is part of what you are practicing.
+Don't strain to find it. Continue with the earlier steps or try again another time.
 
-**You get confused when several things are happening at once.** Drop one element and continue with something simpler. When that becomes easy, add complexity again.
+### You lose track of the count or your heartbeat.
 
-**Slowing your breathing or pausing feels uncomfortable.** Don't force it. Return to comfortable breathing and stay with an earlier step.
+Simply start again. Keeping track is part of what you are practicing.
+
+### You get confused when several things are happening at once.
+
+Drop one element and continue with something simpler. When that becomes easy, add complexity again.
+
+### Slowing your breathing or pausing feels uncomfortable.
+
+Don't force it. Return to comfortable breathing and stay with an earlier step.

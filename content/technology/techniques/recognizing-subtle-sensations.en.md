@@ -20,4 +20,6 @@ You may begin to recognize subtle sensations associated with moving your attenti
 
 ## Troubleshooting
 
-**You have trouble moving your attention deliberately around your body.** Try the Body Scanning exercise in Appendix – Supporting Your Practice.
+### You have trouble moving your attention deliberately around your body.
+
+Try the Body Scanning exercise in Appendix – Supporting Your Practice.

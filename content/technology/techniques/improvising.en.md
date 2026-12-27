@@ -18,6 +18,10 @@ You may produce something you did not consciously decide.
 
 ## Troubleshooting
 
-**Nothing comes.** Don't wait for something spontaneous to happen before you begin. Start doing something consciously, then gradually make fewer decisions about what comes next. Doodle, then gradually stop deciding what to draw; speak, then gradually stop deciding what to say; move, then gradually stop deciding how to move; or use another form of improvisation that feels natural to you.
+### Nothing comes.
 
-**It feels like you're just making it up.** That's fine. You don't need to decide where an impulse came from. The aim is to experiment with allowing your unconscious mind to take over more of what you are doing. Keep observing what happens.
+Don't wait for something spontaneous to happen before you begin. Start doing something consciously, then gradually make fewer decisions about what comes next. Doodle, then gradually stop deciding what to draw; speak, then gradually stop deciding what to say; move, then gradually stop deciding how to move; or use another form of improvisation that feels natural to you.
+
+### It feels like you're just making it up.
+
+That's fine. You don't need to decide where an impulse came from. The aim is to experiment with allowing your unconscious mind to take over more of what you are doing. Keep observing what happens.

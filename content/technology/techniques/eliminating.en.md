@@ -20,8 +20,14 @@ Some people experience relief from pain. Others report the sensation that someth
 
 ## Troubleshooting
 
-**You can't distinguish subtle sensations from ordinary bodily sensations.** Return to Recognizing Subtle Sensations and experiment with it for a while longer.
+### You can't distinguish subtle sensations from ordinary bodily sensations.
 
-**You can feel something but can't move it.** Don't force it. Experiment with small movements first. Try different intentions or imagery and observe whether anything changes. You can return to Eliminating on another day.
+Return to Recognizing Subtle Sensations and experiment with it for a while longer.
 
-**You can move subtle matter but can't make it disappear.** Experiment with moving it toward the center of your chest. Rather than trying to make it disappear where it is, explore the area and look for a place where it seems to disappear more easily. It may take some exploration to find that place. If you don't find it during this session, return to Wiping or Clearing and try again another day.
+### You can feel something but can't move it.
+
+Don't force it. Experiment with small movements first. Try different intentions or imagery and observe whether anything changes. You can return to Eliminating on another day.
+
+### You can move subtle matter but can't make it disappear.
+
+Experiment with moving it toward the center of your chest. Rather than trying to make it disappear where it is, explore the area and look for a place where it seems to disappear more easily. It may take some exploration to find that place. If you don't find it during this session, return to Wiping or Clearing and try again another day.

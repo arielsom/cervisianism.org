@@ -22,6 +22,10 @@ Repeating the mantra may help you maintain your focus and bring your attention b
 
 ## Troubleshooting
 
-**You forget to repeat the mantra.** When you notice, simply start again. Losing track of the mantra is another way of noticing that your attention has wandered.
+### You forget to repeat the mantra.
 
-**The mantra doesn't seem to help.** Try changing the wording, shortening the phrase, or slowing down the repetition. You can also try saying it aloud if you were repeating it silently, or silently if you were saying it aloud. If the mantra remains distracting or unhelpful, you don't need to use it.
+When you notice, simply start again. Losing track of the mantra is another way of noticing that your attention has wandered.
+
+### The mantra doesn't seem to help.
+
+Try changing the wording, shortening the phrase, or slowing down the repetition. You can also try saying it aloud if you were repeating it silently, or silently if you were saying it aloud. If the mantra remains distracting or unhelpful, you don't need to use it.

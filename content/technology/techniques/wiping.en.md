@@ -14,4 +14,6 @@ Some people report a slight buzzing or tingling sensation for a second or so whe
 
 ## Troubleshooting
 
-**You have trouble moving your attention deliberately through the area.** Try the Body Scanning exercise in Appendix – Supporting Your Practice.
+### You have trouble moving your attention deliberately through the area.
+
+Try the Body Scanning exercise in Appendix – Supporting Your Practice.

@@ -22,6 +22,10 @@ With practice, you should become able to pick out bass lines that were previousl
 
 ## Troubleshooting
 
-**Your attention keeps returning to the melody or other instruments.** Bring your attention back to the bass and continue listening. This is part of what the exercise is training.
+### Your attention keeps returning to the melody or other instruments.
 
-**You can't hear the bass line at all.** Choose a piece where the bass is easier to distinguish and practice with that first. Return to the more difficult piece later.
+Bring your attention back to the bass and continue listening. This is part of what the exercise is training.
+
+### You can't hear the bass line at all.
+
+Choose a piece where the bass is easier to distinguish and practice with that first. Return to the more difficult piece later.

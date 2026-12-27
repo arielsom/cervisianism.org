@@ -14,4 +14,6 @@ With practice, you may find it easier to remain aware of your surroundings while
 
 ## Troubleshooting
 
-**Sitting still feels uncomfortable.** Don't force yourself to remain still for a long time. Start with a short period and gradually extend it. If your attention wanders completely, simply notice that it happened and return to the exercise.
+### Sitting still feels uncomfortable.
+
+Don't force yourself to remain still for a long time. Start with a short period and gradually extend it. If your attention wanders completely, simply notice that it happened and return to the exercise.

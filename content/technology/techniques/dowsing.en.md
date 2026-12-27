@@ -18,8 +18,14 @@ Some people find that the pendulum begins to produce responses they find useful.
 
 ## Troubleshooting
 
-**The pendulum doesn't move.** Don't force it. Return to questions whose answers you already know and wait to see whether a movement emerges. If nothing happens, leave it and try again later. Practicing Improvising may also help, as it develops the same ability to allow your unconscious mind to influence what you do.
+### The pendulum doesn't move.
 
-**You feel that you're consciously moving the pendulum.** That's fine at first. Don't try to determine exactly where the movement is coming from. Ask questions whose answers you already know and observe whether consistent patterns emerge.
+Don't force it. Return to questions whose answers you already know and wait to see whether a movement emerges. If nothing happens, leave it and try again later. Practicing Improvising may also help, as it develops the same ability to allow your unconscious mind to influence what you do.
 
-**The answers are inconsistent.** Don't try to interpret every movement as meaningful. Return to known questions and see whether the responses improve over time.
+### You feel that you're consciously moving the pendulum.
+
+That's fine at first. Don't try to determine exactly where the movement is coming from. Ask questions whose answers you already know and observe whether consistent patterns emerge.
+
+### The answers are inconsistent.
+
+Don't try to interpret every movement as meaningful. Return to known questions and see whether the responses improve over time.

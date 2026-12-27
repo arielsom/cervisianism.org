@@ -32,6 +32,10 @@ If you can use Dowsing or Inner Dialog, you can also ask whether Receiving seems
 
 ## Troubleshooting
 
-**The framing gets in the way.** Adapt it. Words such as “God,” “universe,” or “love” are not essential to the experiment. Use language that allows you to approach the technique sincerely while preserving the underlying intention of receiving something nurturing, accepting, or supportive.
+### The framing gets in the way.
 
-**Nothing happens.** Don't force a response. Try again another time or skip the technique. Receiving is not required to use the other techniques.
+Adapt it. Words such as “God,” “universe,” or “love” are not essential to the experiment. Use language that allows you to approach the technique sincerely while preserving the underlying intention of receiving something nurturing, accepting, or supportive.
+
+### Nothing happens.
+
+Don't force a response. Try again another time or skip the technique. Receiving is not required to use the other techniques.

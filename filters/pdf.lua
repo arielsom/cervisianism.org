@@ -1,32 +1,88 @@
 
+local function latex(text)
+    return pandoc.RawBlock("latex", text)
+end
+
+local function latex_title(inlines)
+    local doc = pandoc.Pandoc({
+        pandoc.Plain(inlines)
+    })
+
+    return pandoc.write(doc, "latex"):gsub("%s+$", "")
+end
+
 function Div(el)
-    if not el.classes:includes("included") then
-        return nil
+    if el.classes:includes("table-of-contents") then
+        return {
+            latex("\\clearpage"),
+            latex("\\tableofcontents")
+        }
     end
 
     local label
 
-    if el.classes:includes("techniques") then
-        label = "TECHNIQUE"
-    elseif el.classes:includes("exercises") then
-        label = "EXERCISE"
-    else
+    if el.classes:includes("demonstration") then
+        label = "DEMONSTRATION"
+
+    elseif el.classes:includes("included") then
+        if el.classes:includes("techniques") then
+            label = "TECHNIQUE"
+        elseif el.classes:includes("exercises") then
+            label = "EXERCISE"
+        end
+    end
+
+    if not label then
         return nil
+    end
+
+    local name = ""
+
+    for _, block in ipairs(el.content) do
+        if block.t == "Header" then
+            name = latex_title(block.content)
+            break
+        end
     end
 
     local blocks = pandoc.List()
 
-    blocks:insert(pandoc.RawBlock(
-        "latex",
-        "\\begin{technologybox}{" .. label .. "}"
+    blocks:insert(latex(
+        "\\begin{technologybox}{" ..
+        label .. "}{" .. name .. "}"
     ))
 
-    blocks:extend(el.content)
+    local previous = nil
 
-    blocks:insert(pandoc.RawBlock(
-        "latex",
-        "\\end{technologybox}"
-    ))
+    for _, block in ipairs(el.content) do
+        if previous == "Para" and block.t == "Para" then
+            blocks:insert(latex("\\vspace{6pt}"))
+        end
+
+        blocks:insert(block)
+        previous = block.t
+    end
+
+    blocks:insert(latex("\\end{technologybox}"))
 
     return blocks
+end
+
+function Header(el)
+    if el.level == 1 then
+        local name = latex_title(el.content)
+
+        return latex(
+            "\\begin{center}\n" ..
+            "{\\LARGE\\bfseries " .. name .. "\\par}\n" ..
+            "\\end{center}"
+        )
+    end
+
+    if el.level == 2 then
+        return {
+            latex("\\clearpage"),
+            el
+        }
+    end
 end
