@@ -310,7 +310,10 @@ def main():
         args.output.parent.mkdir(parents=True, exist_ok=True)
         options = ['-f', 'json', '-o', str(args.output)]
         if args.output.suffix.lower() in ('.pdf', '.tex'):
+            lang = args.source.stem.rsplit('.', 1)[-1]
+
             options += [
+                '-M', f'lang={lang}',
                 '--pdf-engine', args.pdf_engine,
                 '--lua-filter', str(ROOT / 'filters/pdf.lua'),
                 '--include-in-header',

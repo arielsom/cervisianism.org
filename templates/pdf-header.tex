@@ -23,7 +23,7 @@
     {0pt}{8pt}{3pt}
 
 % Technology and demonstration boxes.
-\newtcolorbox{technologybox}[2]{
+\newtcolorbox{technologybox}[3]{
     breakable,
     colback=gray!5,
     colframe=gray!40,
@@ -31,7 +31,7 @@
     coltitle=black,
     fonttitle=\small\bfseries,
     title={#1},
-    title after break={#2 -- continued},
+    title after break={#2 -- #3},
     boxrule=0.5pt,
     arc=0pt,
     left=3mm,

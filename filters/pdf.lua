@@ -1,4 +1,21 @@
 
+local translations = {
+    en = {
+        demonstration = "DEMONSTRATION",
+        technique = "TECHNIQUE",
+        exercise = "EXERCISE",
+        continued = "continued"
+    },
+    fr = {
+        demonstration = "DÉMONSTRATION",
+        technique = "TECHNIQUE",
+        exercise = "EXERCICE",
+        continued = "suite"
+    }
+}
+
+local labels = translations.en
+
 local function latex(text)
     return pandoc.RawBlock("latex", text)
 end
@@ -9,6 +26,11 @@ local function latex_title(inlines)
     })
 
     return pandoc.write(doc, "latex"):gsub("%s+$", "")
+end
+
+function Meta(meta)
+    local lang = pandoc.utils.stringify(meta.lang or "en")
+    labels = translations[lang] or translations.en
 end
 
 function Div(el)
@@ -22,13 +44,13 @@ function Div(el)
     local label
 
     if el.classes:includes("demonstration") then
-        label = "DEMONSTRATION"
+        label = labels.demonstration
 
     elseif el.classes:includes("included") then
         if el.classes:includes("techniques") then
-            label = "TECHNIQUE"
+            label = labels.technique
         elseif el.classes:includes("exercises") then
-            label = "EXERCISE"
+            label = labels.exercise
         end
     end
 
@@ -49,7 +71,8 @@ function Div(el)
 
     blocks:insert(latex(
         "\\begin{technologybox}{" ..
-        label .. "}{" .. name .. "}"
+        label .. "}{" .. name .. "}{" ..
+        labels.continued .. "}"
     ))
 
     local previous = nil
@@ -86,3 +109,9 @@ function Header(el)
         }
     end
 end
+
+return {
+    { Meta = Meta },
+    { Div = Div },
+    { Header = Header }
+}

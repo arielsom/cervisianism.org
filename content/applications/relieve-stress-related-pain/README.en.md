@@ -111,7 +111,7 @@ This is the end of your second lesson. Practice this way for about a week. After
 
 The techniques in Lesson 2 work directly on a pain point you have already located. But sometimes you get better results by working somewhere else. For example, the pain may be felt in your forearm, but you may get better results by working on your shoulder. You may also find that the pain seems connected to an emotion, memory, conflict, or other issue. Treat any such connection as a hypothesis, not an explanation. For now, it is enough to keep these different possibilities in mind. In the next lesson, we will introduce a simple model for thinking about how they may relate to one another. First, you need ways to investigate those possibilities.
 
-In this lesson, you will learn ways to communicate with your mind and gather information that can help you decide where to work and what to do. For the purposes of these experiments, it can be useful to think of your mind as containing different parts, some of which may have problems or information that are not immediately available to your conscious awareness. We'll also sometimes talk about communicating with your heart or other parts of your body. What is actually going on is beyond the scope of this book. As in the previous lesson, treat the following as experiments.
+In this lesson, you will learn ways to communicate with your mind and gather information that can help you decide where to work and what to do. In these experiments, you may perceive your mind as having different parts, some of which have problems or hold information that is not immediately accessible to you. Work with your mind as you perceive it, without worrying about how it actually operates. As in the previous lesson, treat the following as experiments.
 
 Think of yourself as the manager of a team. If someone on the team signals that something is wrong, simply trying to stop the signal may not solve the problem. A good manager tries to find out what is wrong. The techniques in this lesson give you ways to do the same. When in pain, see whether you can start a conversation.
 
@@ -177,7 +177,7 @@ Keep what proves useful.
 
 It may be worth revisiting abandoned techniques a few weeks later, as you may respond differently to them.
 
-## Lesson 5 – Beyond immediate pain
+## Lesson 5 — Beyond immediate pain
 
 So far, you have mostly used techniques in response to pain. But you don't have to wait for something to hurt before experimenting. The two techniques in this lesson can simply be practiced to see what effects they have. You may notice changes in pain, tension, anxiety, or other aspects of how you feel.
 

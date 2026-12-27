@@ -227,7 +227,7 @@ Une partie de ce que vous ressentez peut être comprise à la lumière des conna
 
 ### Comment et pourquoi ces techniques ont-elles été développées ?
 
-J’ai initialement développé ces techniques pour mon propre usage. Certaines sont nées d’éléments disparates trouvés dans des livres ou glanés au fil de conversations ; d’autres, que j’ai élaborées de toutes pièces. Je les ai expérimentées, adaptées et combinées, puis j’ai conservé ce qui m’était utile.
+J’ai initialement développé ces techniques pour mon propre usage. Certaines sont nées d’éléments disparates trouvés dans des livres ou glanés au fil de conversations ; j’en ai élaboré d’autres de toutes pièces. Je les ai expérimentées, adaptées et combinées, puis j’ai conservé ce qui m’était utile.
 
 J’ai abordé cela davantage en ingénieur qu’en scientifique. Expliquer un phénomène et apprendre à l’utiliser sont deux problèmes différents. J’ai cherché à comprendre suffisamment le comportement de ces phénomènes pour en tirer quelque chose d’utile, sans supposer que je comprenais pourquoi ils se comportaient ainsi.
 
