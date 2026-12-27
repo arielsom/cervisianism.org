@@ -1,0 +1,61 @@
+source,fr,es,note,status
+Mind-Fu,Mind-Fu,Mind-Fu,Project name; never translate,locked
+Module,module,módulo,Use for a functional unit of the mind,preferred
+Signal,signal,señal,Information noticed by a module,preferred
+Backlog,Backlog,Backlog,Keep the software metaphor and capitalization,locked
+Release,libération,liberación,Letting go rather than a software release,preferred
+Coherence,cohérence,coherencia,Internal alignment; avoid consistency when conceptual,preferred
+Attention,Attention,Atención,Capitalized named notion; capacity for selecting what is foregrounded,locked
+Intention,Intention,Intención,Capitalized named notion; direction chosen by the person,locked
+practice,pratique,práctica,Prefer the noun of lived practice over training,preferred
+practitioner,pratiquant,practicante,A person who practices Mind-Fu,preferred
+mind,esprit,mente,Use for the mind as the field a person observes and works with,preferred
+stress-related pain,douleur liée au stress,dolor relacionado con el estrés,Pain that appears to be affected by stress; do not imply that it is imaginary or exclusively caused by stress,preferred
+pain point,zone douloureuse,punto doloroso,A localized area of pain; not the business metaphor,preferred
+relief,soulagement,alivio,Reduction of pain or tension,preferred
+feedback,feedback,respuesta,Information returned by an action or experience; keep feedback in English in French; in Spanish prefer the contextually natural respuesta información señal or indicación,preferred
+experiment,expérience,experimento,A concrete deliberate test; distinguish from lived experience,preferred
+experimentation,expérimentation,experimentación,The process of testing and observing; translate verbal forms idiomatically,preferred
+hypothesis,hypothèse,hipótesis,A tentative interpretation rather than an established fact,preferred
+unconscious mind,inconscient,mente inconsciente,The non-conscious part of the mind; avoid implying a separate entity,preferred
+parts of your mind,parties de votre esprit,partes de tu mente,Functional or experiential parts used as a working model,preferred
+subtle sensations,sensations subtiles,sensaciones sutiles,Defined term for the reported internal sensations,locked
+subtle matter,matière subtile,materia sutil,Convenient experiential label only; do not imply that a physical or metaphysical substance exists,locked
+direct techniques,techniques directes,técnicas directas,Techniques that consciously work with subtle sensations,preferred
+indirect techniques,techniques indirectes,técnicas indirectas,Techniques that do not require clear perception of subtle sensations,preferred
+non-localized techniques,techniques non localisées,técnicas no localizadas,Techniques that do not begin from a known pain point,preferred
+The 3 Domains Model,Le Modèle des 3 Domaines,El Modelo de los 3 Dominios,Named working model; preserve capitalization and numeral,locked
+Psychological domain,Domaine Psychologique,Dominio Psicológico,Model label; use lowercase in running prose,preferred
+Subtle domain,Domaine Subtil,Dominio Sutil,Model label; use lowercase in running prose,preferred
+Physical domain,Domaine Physique,Dominio Físico,Model label; use lowercase in running prose,preferred
+let go,lâcher prise,soltar,Allow behavior or experience to unfold without forcing it,preferred
+unconditional love,amour inconditionnel,amor incondicional,Nurturing and accepting experience; not necessarily romantic or emotional love,preferred
+touchless massage,massage sans contact,masaje sin contacto,A massage-like practice performed without physical contact,preferred
+self-knowledge,connaissance de soi,autoconocimiento,Knowledge gained through observing and communicating with one's own mind,preferred
+Body Scanning,Exploration Corporelle,Exploración Corporal,Technique name; preserve name capitalization in headings and cross-references,locked
+Wiping,Essuyage,Limpieza,Technique name; moving attention through a painful area,locked
+Clearing,Dégagement,Despeje,Technique name; using breath and intention to remove what no longer belongs,locked
+Improvising,Improvisation,Improvisación,Technique name; allowing behavior to unfold without planning each action,locked
+Dowsing,Radiesthésie,Radiestesia,Technique name; asking yes or no questions with a pendulum,locked
+Inner Dialog,Dialogue Intérieur,Diálogo Interior,Technique name; communicating with parts of the mind,locked
+Recognizing Subtle Sensations,Reconnaître les Sensations Subtiles,Reconocer las Sensaciones Sutiles,Technique name,locked
+Recognizing subtle sensations,Reconnaître les Sensations Subtiles,Reconocer las Sensaciones Sutiles,Source capitalization variant used in cross-references; preserve full target-name capitalization,locked
+Eliminating,Élimination,Eliminación,Technique name; deliberately moving and removing subtle matter,locked
+Sweeping,Balayage,Barrido,Technique name; moving subtle matter through the body,locked
+Receiving,Recevoir,Recibir,Technique name; cultivating a receptive and accepting internal state,locked
+Bass Line,Ligne de Basse,Línea de Bajo,Exercise name; preserve named-exercise capitalization,locked
+Sitting like a cat,S’asseoir comme un chat,Sentarse como un gato,Exercise name,locked
+Mantra,mantra,mantra,A repeated statement of intention used in a practical sense,preferred
+Supporting Your Practice,Soutenir votre pratique,Apoyar tu práctica,Appendix title and cross-reference,locked
+Increasingly complex breathing,Respiration de complexité croissante,Respiración Cada Vez Más Compleja,Exercise name,locked
+manager,manager,responsable,Team analogy; in Spanish prefer a gender-neutral contextual construction such as responsable de un equipo,preferred
+look forward to,avoir plaisir à retrouver,tener ganas de retomar,Translate idiomatically according to what the reader anticipates returning to,preferred
+Summary,Résumé,Resumen,Recurring technique-section label,preferred
+What to expect,À quoi s’attendre,Qué esperar,Recurring technique-section label,preferred
+Troubleshooting,En cas de difficulté,Si tienes dificultades,Recurring technique-section label,preferred
+TECHNIQUE,TECHNIQUE,TÉCNICA,All-caps structural label; do not apply to ordinary lowercase uses,preferred
+EXERCISE,EXERCICE,EJERCICIO,All-caps structural label,preferred
+Lesson,Leçon,Lección,Structural heading label,preferred
+Appendix,Annexe,Apéndice,Structural heading label,preferred
+Table of contents,Table des matières,Índice,Structural heading,preferred
+Frequently Asked Questions,Questions fréquentes,Preguntas frecuentes,Structural heading,preferred

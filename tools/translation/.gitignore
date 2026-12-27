@@ -1,0 +1,9 @@
+/input/*
+!/input/PLACE-SOURCE-HERE.txt
+/jobs/
+/output/
+/qa/
+__pycache__/
+.venv/
+.env
+.env.*
