@@ -23,20 +23,6 @@ It's the instrument through which we experience existence. Normal engineers his 
 
 It turns out that engineering our minds radically changes what we want. Changing what we want changes what we become. Scale that up and you're changing Normal. And with that, the future.
 
-**4. Why?**
-
-Sounds like a lot of work. Why not just go on holiday like Normal?
-
-Well, let me ask you this: would you rather be comfortable or would you rather feel alive?
-
-We know our answer.
-
 **5. And now...**
 
 So, to all the doomers, and to all those who think we're stuck with today's Normal: hold my beer.
-
----
-
-[Is the smooth jazz cruise ultra all-inclusive?](https://www.youtube.com/watch?v=QN2RnjFHmNY)
-
-[Let's rock!](projects.html)

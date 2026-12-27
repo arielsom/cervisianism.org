@@ -25,20 +25,7 @@ C'est l'instrument à travers lequel on fait l'expérience de la vie. Normal che
 
 Il se trouve que transformer notre esprit change radicalement ce dont on a envie. Changer ce dont on a envie change ce qu'on devient. A grande échelle, ça change Normal. Et avec ça, l'avenir.
 
-**4. Pourquoi?**
-
-Ça a l'air de demander pas mal de boulot. Pourquoi ne pas simplement partir en vacances comme Normal ?
-
-Eh bien, à notre tour de vous poser une question : Vous préférez être confortable, ou vous sentir vivant ?
-
-Nous, on connaît notre réponse.
-
-**5. En conclusion...**
+**4. En conclusion**
 
 Alors, à tous les prophètes de malheur, et à tous ceux qui pensent qu'on est condamnés au Normal d'aujourd'hui : tiens ma bière.
 
----
-
-[La croisière smooth jazz, c'est en ultra all-inclusive?](https://www.youtube.com/watch?v=QN2RnjFHmNY)
-
-[Let's rock!](projects.html){lang=en}
