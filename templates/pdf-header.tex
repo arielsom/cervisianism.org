@@ -1,0 +1,21 @@
+
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+
+\newtcolorbox{technologybox}[1]{
+    breakable,
+    colback=gray!5,
+    colframe=gray!40,
+    colbacktitle=gray!15,
+    coltitle=black,
+    fonttitle=\small\bfseries,
+    title={#1},
+    boxrule=0.5pt,
+    arc=0pt,
+    left=3mm,
+    right=3mm,
+    top=2mm,
+    bottom=2mm,
+    before skip=12pt,
+    after skip=12pt
+}

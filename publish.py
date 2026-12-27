@@ -276,7 +276,12 @@ def main():
         args.output.parent.mkdir(parents=True, exist_ok=True)
         options = ['-f', 'json', '-o', str(args.output)]
         if args.output.suffix.lower() == '.pdf':
-            options += ['--pdf-engine', args.pdf_engine]
+            options += [
+                '--pdf-engine', args.pdf_engine,
+                '--lua-filter', str(ROOT / 'filters/pdf.lua'),
+                '--include-in-header',
+                str(ROOT / 'templates/pdf-header.tex'),
+            ]            
         subprocess.run(['pandoc', *options], input=json.dumps(assembled),
                        encoding='utf-8', check=True)
 
