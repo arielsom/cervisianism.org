@@ -2,7 +2,7 @@
 
 ## Summary
 
-Use your breath and intention to bring freshness to the area as you inhale and remove unwanted material as you exhale. Observe what changes.
+Use your breath and intention to bring freshness into the area as you inhale and remove whatever is undesirable as you exhale. Observe what changes.
 
 ## Instructions
 

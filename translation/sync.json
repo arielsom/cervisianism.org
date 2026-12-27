@@ -1,0 +1,85 @@
+{
+  "pages": {
+    ".": {
+      "en": "b1f8e033f80556152dc5e971374ee9f20dd05f432a70f998db62575c00fc4f7f",
+      "fr": "65ba78ec38c8205e39d7da5d2c9abecb4643dc266e86033a438712bc105f3cf3"
+    },
+    "applications/relieve-stress-related-pain": {
+      "en": "c8711bd31ef8d3a2a704340f24936e7c7ee90eb0e0574d9f1adf634f6ee3131b",
+      "fr": "600efb1f53594135e2e7ae117347634d3d7989ac8e86bd67fe4ff2c3d79e9352"
+    },
+    "technology/exercises/bass-line": {
+      "en": "3cab820cad2bfbd5370ac78c768b858c63d6a5ef5478fb53bdc826412d175d79",
+      "fr": "fe8c88fc2d7fc1541e9985fd239db51dcbcc10f8dd546a90f54710e7c8f440ef"
+    },
+    "technology/exercises/body-scanning": {
+      "en": "222cf52b4825f4466f2aa7e5d38177372cbc91eabeffa49bc04aba52ec17b948",
+      "fr": "2d4ab2b21d1a16ab3f002d9fff869e72d98e6e2196551a091f8befcfa13ce928"
+    },
+    "technology/exercises/increasingly-complex-breathing": {
+      "en": "d1054e705425b5d6485bea7c341230e48de7195275ed59b4b384da36a599eb68",
+      "fr": "2bdd8fd7900e2096a0ccb3e138cf29a055fb6ab1b3a94b1349bed1bba97108f2"
+    },
+    "technology/exercises/mantra": {
+      "en": "596c70faab75945825dbfa46f19ac4cc9272cdb4ada5c4aa3bcf51ecd0281914",
+      "fr": "f04d1e3b6284fc32f41e8a73e6e61d027b10cb5d823743fbbb7bc7064cb06faf"
+    },
+    "technology/exercises/sitting-like-a-cat": {
+      "en": "964bbbdd05a155b4ce6ba48f72de4c356f737ee0c6fba6ffb4ee912b7d8bba7c",
+      "fr": "e920bffbd60968e064a52a73b4a8cb59b3990152247ce140fbf43e964806afcb"
+    },
+    "technology/methodology/building-a-practice": {
+      "en": "c7582c74e98b9ef3b5897808892820ec22c0958ba3a1bbb56bcdec6dd215d5ed",
+      "fr": "5971a0cb1d8a495602bf49c067a76ced38247e5500813b3f41e579fa224cfe3d"
+    },
+    "technology/methodology/how-to-experiment": {
+      "en": "0d75a455ed58f54438d8f616739770f8eb2c936e28aa861dce25b4b2163493c7",
+      "fr": "a87f6638c163a2f4a57aaa5b89b08436b33fd67fbf1fa5187a4d8e429c67f7e6"
+    },
+    "technology/models/subtle-sensations": {
+      "en": "a8640b326d2496885c452f1e4f593738f06645ef535467c7c64c959f1297ad8c",
+      "fr": "ce1dcabd87c86dd3b72d214ec13020f5662c62fb79df3dd010f624e2a09c687a"
+    },
+    "technology/models/three-domains-model": {
+      "en": "60fb674bee533b6d9293c2f512f61ffb1f1ff3fb4fb61d8ca4cfa46b47b107ed",
+      "fr": "433088d7ddba775a68c2a754091cf05f2d62aebf04a98d6369785f47a456effc"
+    },
+    "technology/techniques/clearing": {
+      "en": "484288bbec5f8a66162b61b4961d2e3f9e82d8ab7a1351b61edbb78f56004851",
+      "fr": "bb374bcf6ab7c615acbd4aeda17b584c09718994a8267d9e8427bd03db1adcc6"
+    },
+    "technology/techniques/dowsing": {
+      "en": "8a2ab730673c30f9ed558154886c1465d03b740ac4ead91f3ed44e389f73b07b",
+      "fr": "03d54901b9985693b99259f0d17c942e04cb97192573c0435d2150921f29d3b3"
+    },
+    "technology/techniques/eliminating": {
+      "en": "bc79d4a34aebea3a13019b5db6d3afbf81bf4f86cbe30c190b160fce3d887c2d",
+      "fr": "cbb0fa9990b7d8ce1fecbe34372d5aa28539c651bdd0387733d68b40aee719aa"
+    },
+    "technology/techniques/improvising": {
+      "en": "6aadd6f25ac15a9294a7dd6e1204c2a4b7e0acffbfe7ec5d613447e1e176afec",
+      "fr": "18a0030c04185fe22cfba20a1dcfc6ecbcf5e0b76a0e7b8fba6b584370fa7a8e"
+    },
+    "technology/techniques/inner-dialog": {
+      "en": "250f1e41436f59a74c247da488940c6bd04b1e622bb1b093bdd6c823b93ed3cf",
+      "fr": "e83e6aca0d8b53b1f7728950f96fe4f18ebd5e0cd04690d0ff674105f8cc2e96"
+    },
+    "technology/techniques/receiving": {
+      "en": "49be2b1e1c2285f14363123928a1e0f51efd8594724d0ab76bf6890b757a9abc",
+      "fr": "1f163a22c1d7938626d8985d58735d00e56d53475920908027d6dcd7e5c08068"
+    },
+    "technology/techniques/recognizing-subtle-sensations": {
+      "en": "55c1b18fb21ca7403397ab7b739584414e14f29a0c5a9ee7f44f2449d41287ba",
+      "fr": "290f2a1a06012be7073cd70406ae55cd9fb6979c0467fdda5915c37ca1119742"
+    },
+    "technology/techniques/sweeping": {
+      "en": "2fa3f033943251696a3f9b760563d7a434c1d4d59ed0d2f68129da50ad26c79b",
+      "fr": "8eff6b88efc96475cbaea1ba831df1532c1d94a4b622e7dcc504b3514424e384"
+    },
+    "technology/techniques/wiping": {
+      "en": "daf6ff30b47b82e215543e335ffab99fccd54d316ada8841a3f96e7d8c2e0560",
+      "fr": "b14824511aed955b77510f16b5a080b9b5a8f2789229c624be8f541d8c90edb0"
+    }
+  },
+  "version": 1
+}
