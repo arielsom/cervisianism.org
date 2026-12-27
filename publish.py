@@ -17,33 +17,72 @@ def pandoc(args, data):
                           stdout=subprocess.PIPE, check=True).stdout
 
 
+
 def assemble(path, base=1, stack=()):
-    """Expand top-level standalone include paragraphs; shift asset headings."""
+    """Expand standalone includes with explicit heading levels."""
     path = path.resolve()
+
     if path in stack:
         raise ValueError(f'Circular inclusion: {path}')
-    doc = json.loads(pandoc(['-f', READER, '-t', 'json'],
-                            path.read_text(encoding='utf-8')))
+
+    doc = json.loads(pandoc(
+        ['-f', READER, '-t', 'json'],
+        path.read_text(encoding='utf-8')
+    ))
+
     blocks = []
-    level = base - 1
+
     for block in doc['blocks']:
         if block['t'] == 'Header':
             level = block['c'][0] + base - 1
+
             if level > 6:
                 raise ValueError(f'Heading exceeds level 6: {path}')
+
             block['c'][0] = level
+
         if block['t'] == 'Para':
             inline = block['c']
+
             if all(x['t'] in ('Str', 'Space') for x in inline):
-                text = ''.join(x['c'] if x['t'] == 'Str' else ' ' for x in inline)
-                match = re.fullmatch(r'\{\{include: (.+)\}\}', text)
-                if match:
-                    child = assemble(path.parent / match[1], level + 1, (*stack, path))
-                    blocks.extend(child['blocks'])
+                text = ''.join(
+                    x['c'] if x['t'] == 'Str' else ' '
+                    for x in inline
+                )
+
+                if text.startswith('{{include:'):
+                    match = re.fullmatch(
+                        r'\{\{include:([1-6]) (.+)\}\}', text
+                    )
+
+                    if not match:
+                        raise ValueError(
+                            f'Invalid inclusion in {path}: {text}'
+                        )
+
+                    child_base = base + int(match[1]) - 1
+                    child = assemble(
+                        path.parent / match[2],
+                        child_base,
+                        (*stack, path)
+                    )
+
+                    asset_type = (path.parent / match[2]).parent.name
+
+                    blocks.append({
+                        't': 'Div',
+                        'c': [
+                            ['', ['included', asset_type], []],
+                            child['blocks']
+                        ]
+                    })
                     continue
+
         blocks.append(block)
+
     doc['blocks'] = blocks
     return doc
+
 
 
 def render(doc, fmt):

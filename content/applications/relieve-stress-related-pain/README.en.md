@@ -46,7 +46,7 @@ Your first task is to choose a pain point you would like to relieve. If you have
 
 Learning with someone experienced in these techniques can accelerate your progress, but it is not a requirement. You can explore everything without help.
 
-{{include: ../../technology/methodology/how-to-experiment.en.md}}
+{{include:3 ../../technology/methodology/how-to-experiment.en.md}}
 
 ### Connecting to unexplored parts of your mind
 
@@ -78,9 +78,9 @@ The purpose is simply to expose you to what you will be experimenting with later
 
 **You're not sure whether you can feel what the practitioner is doing.** Ask them to alternate between working and pausing without telling you when they switch. See whether you can tell the difference.
 
-{{include: ../../technology/techniques/wiping.en.md}}
+{{include:3 ../../technology/techniques/wiping.en.md}}
 
-{{include: ../../technology/techniques/clearing.en.md}}
+{{include:3 ../../technology/techniques/clearing.en.md}}
 
 Wiping and Clearing are two different approaches to the same goal: relief of a localized pain point. People differ in which they find easier or more effective. Choose one for now and focus on it.
 
@@ -118,11 +118,11 @@ These techniques can also be useful for developing self-knowledge. Feel free to 
 
 For convenience, we'll use “unconscious mind” to refer to mental processes outside your current conscious awareness, without assuming any particular model of how the mind is organized.
 
-{{include: ../../technology/techniques/improvising.en.md}}
+{{include:3 ../../technology/techniques/improvising.en.md}}
 
-{{include: ../../technology/techniques/dowsing.en.md}}
+{{include:3 ../../technology/techniques/dowsing.en.md}}
 
-{{include: ../../technology/techniques/inner-dialog.en.md}}
+{{include:3 ../../technology/techniques/inner-dialog.en.md}}
 
 If you have managed to ask your mind simple questions, either via Dowsing or Inner Dialog, integrate the relevant technique into your practice. Whenever you wish to work on a pain point, focus your attention on it first and use Dowsing or Inner Dialog to ask what might help. You can also ask different parts of your body for information—your heart, your stomach, or anywhere else your intuition guides you. After using a technique, ask for feedback.
 
@@ -136,9 +136,9 @@ If neither Dowsing nor Inner Dialog works reliably for you, feel free to move on
 
 Wiping and Clearing can provide relief without requiring you to perceive exactly what is happening. Sometimes, however, working more directly can be useful, especially with pain points that are difficult to relieve with the basic techniques.
 
-{{include: ../../technology/models/subtle-sensations.en.md}}
+{{include:3 ../../technology/models/subtle-sensations.en.md}}
 
-{{include: ../../technology/models/three-domains-model.en.md}}
+{{include:3 ../../technology/models/three-domains-model.en.md}}
 
 ### Indirect and direct techniques
 
@@ -150,9 +150,9 @@ This lesson has two steps:
 
 2. Eliminating: Experiment with deliberately moving and eliminating subtle matter, and observe what happens to the associated pain.
 
-{{include: ../../technology/techniques/recognizing-subtle-sensations.en.md}}
+{{include:3 ../../technology/techniques/recognizing-subtle-sensations.en.md}}
 
-{{include: ../../technology/techniques/eliminating.en.md}}
+{{include:3 ../../technology/techniques/eliminating.en.md}}
 
 If the pain returns after successful relief, the 3 Domains Model above suggests another possibility to investigate: something in the psychological domain may be contributing to what you experience in the subtle domain. The communication techniques from Lesson 3 may help you explore this.
 
@@ -174,9 +174,9 @@ So far, you have mostly used techniques in response to pain. But you don't have 
 
 2. Receiving: Experiment with a broader receptive state that does not focus on a particular area.
 
-{{include: ../../technology/techniques/sweeping.en.md}}
+{{include:3 ../../technology/techniques/sweeping.en.md}}
 
-{{include: ../../technology/techniques/receiving.en.md}}
+{{include:3 ../../technology/techniques/receiving.en.md}}
 
 The techniques in this lesson allow you to work without starting from pain. Sweeping may be useful in itself, and it may also reveal areas where other techniques seem worth trying. Receiving can be used independently if you find it useful.
 
@@ -226,20 +226,20 @@ I found the techniques so useful, and their implications so interesting, that I 
 
 If taking notes doesn't distract you from the techniques themselves, they can be very useful. Everyone responds differently to the techniques. Record which one you tried, when you tried it, what happened, and anything else that seems relevant, including the circumstances in which you practiced. Over time, your notes will help you discover which techniques work for you, under which circumstances, and with what results. They will also help you understand your own mind more clearly.
 
-{{include: ../../technology/methodology/building-a-practice.en.md}}
+{{include:2 ../../technology/methodology/building-a-practice.en.md}}
 
 ## Appendix – Supporting Your Practice
 
 I suggest beginning a session with a few minutes of breathing. This can be as short as one minute, or as long as half of your session. It can help you settle in and make it easier to give your attention to the practice. The breathing exercises also train your attention by progressively giving it more to do.
 
-{{include: ../../technology/exercises/increasingly-complex-breathing.en.md}}
+{{include:3 ../../technology/exercises/increasingly-complex-breathing.en.md}}
 
 The following exercises can help you develop skills that support the techniques you have learned. They are not typically part of a session and can be practiced independently.
 
-{{include: ../../technology/exercises/body-scanning.en.md}}
+{{include:3 ../../technology/exercises/body-scanning.en.md}}
 
-{{include: ../../technology/exercises/bass-line.en.md}}
+{{include:3 ../../technology/exercises/bass-line.en.md}}
 
-{{include: ../../technology/exercises/sitting-like-a-cat.en.md}}
+{{include:3 ../../technology/exercises/sitting-like-a-cat.en.md}}
 
-{{include: ../../technology/exercises/mantra.en.md}}
+{{include:3 ../../technology/exercises/mantra.en.md}}
