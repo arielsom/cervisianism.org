@@ -308,7 +308,7 @@ def website(destination):
                 )
 
         language_switch = (
-            '<hr>\n<p>' + ' | '.join(links) + '</p>'
+            '<nav>' + ' | '.join(links) + '</nav>'
             if links else ''
         )
 
