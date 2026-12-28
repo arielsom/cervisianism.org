@@ -1,9 +1,15 @@
 local labels = {}
 
+--- Wrap raw TeX as a Pandoc block.
+-- @param text LaTeX source.
+-- @return RawBlock.
 local function latex(text)
     return pandoc.RawBlock("latex", text)
 end
 
+--- Render heading inlines with Pandoc's LaTeX escaping.
+-- @param inlines Pandoc inline list.
+-- @return LaTeX heading text.
 local function latex_title(inlines)
     local doc = pandoc.Pandoc({
         pandoc.Plain(inlines)
@@ -12,6 +18,8 @@ local function latex_title(inlines)
     return pandoc.write(doc, "latex"):gsub("%s+$", "")
 end
 
+--- Read required publication labels supplied by Python.
+-- @param meta Pandoc metadata; missing labels are errors.
 function Meta(meta)
     local source = meta["publication-labels"]
 
@@ -33,6 +41,9 @@ function Meta(meta)
     end
 end
 
+--- Replace semantic Divs with TOC or technology box blocks.
+-- @param el Pandoc Div.
+-- @return Replacement blocks, or nil to preserve the element.
 function Div(el)
     if el.classes:includes("table-of-contents") then
         return {
@@ -91,6 +102,9 @@ function Div(el)
     return blocks
 end
 
+--- Center H1 and start H2 on a new page.
+-- @param el Pandoc Header.
+-- @return Replacement blocks, or nil for other levels.
 function Header(el)
     if el.level == 1 then
         local name = latex_title(el.content)
@@ -110,6 +124,7 @@ function Header(el)
     end
 end
 
+-- Load labels before expanding Divs; transform headings last.
 return {
     { Meta = Meta },
     { Div = Div },
