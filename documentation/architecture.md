@@ -28,6 +28,7 @@ tests/
 filters/pdf.lua
 templates/page.html
 templates/pdf-header.tex
+assets/                       reusable original visual assets
 static/
 docs/                         published site and PDFs
 preview/                      local disposable builds
@@ -67,7 +68,7 @@ Assembly is independent of output format. Pandoc handles parsing and rendering; 
 
 Language-first URLs, stable untranslated slugs, `index.html` in each directory. Example: `/fr/technology/techniques/wiping/`. Publish every discovered source in supported languages. Missing directory entry pages are generated automatically from folder names; a README supplies editorial content/title when needed. Immediate child links are generated alphabetically by title, breadcrumbs use actual ancestor titles, and language switches appear only where a counterpart exists. Applications are assembled as continuous pages; technology assets are also independently accessible.
 
-Automatic navigation is the default, editorial navigation an exception. No separate manifest, manually maintained navigation tree, publication exclusion mechanism or custom sorting yet. Static files are copied from `static/`; root language redirection lives there. The HTML template is intentionally minimal. Generated directory titles use localization.json, with a humanized slug fallback. Language switches precede breadcrumbs and content.
+Automatic navigation is the default, editorial navigation an exception. No separate manifest, manually maintained navigation tree, publication exclusion mechanism or custom sorting yet. Original reusable visual assets belong in `assets/` and are not automatically published. Web-ready derivatives belong in `static/`. Static files are copied from `static/`; root language redirection lives there. The HTML template is intentionally minimal. Generated directory titles use localization.json, with a humanized slug fallback. Language switches precede breadcrumbs and content.
 
 PDFs live beside their application HTML with the slug as filename. Versions are inside the document rather than in public filenames. Generate PDFs explicitly; a website build should not unexpectedly trigger expensive TeX builds. Download links are generated for existing PDFs.
 
