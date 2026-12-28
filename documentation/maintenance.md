@@ -91,3 +91,21 @@ to automatic title generation.
 
 Publication localization is independent of editorial
 translation and Pandoc's native language handling.
+
+## Publishing downloadable PDFs
+
+Generate PDFs in their definitive publication directories
+before generating the website.
+
+When previewing, copy the PDFs into the corresponding
+preview directories before running the website command.
+
+The website publisher checks for PDF existence in the
+destination directory, not in the source directory.
+
+The download label is defined in localization.json,
+under website.download_pdf for each language.
+
+The publisher does not check whether an existing PDF
+is up to date with its Markdown sources. Regenerating
+outdated PDFs remains the maintainer's responsibility.

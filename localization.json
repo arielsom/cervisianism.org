@@ -14,6 +14,9 @@
             "technique": "TECHNIQUE",
             "exercise": "EXERCISE",
             "continued": "continued"
+        }, 
+        "website": {
+            "download_pdf": "Download PDF"
         }
     },
     "fr": {
@@ -31,6 +34,9 @@
             "technique": "TECHNIQUE",
             "exercise": "EXERCICE",
             "continued": "suite"
+        }, 
+        "website": {
+            "download_pdf": "Télécharger le PDF"
         }
     }
 }

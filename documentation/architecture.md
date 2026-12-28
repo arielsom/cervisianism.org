@@ -99,3 +99,24 @@ to automatic title generation.
 
 Publication localization is independent of editorial
 translation and Pandoc's native language handling.
+
+## Downloadable publications
+
+A PDF can accompany any website content page.
+
+The PDF must be located alongside the generated index.html
+and its filename must match the final segment of the
+content ID, followed by .pdf.
+
+The website publisher detects the PDF and inserts a
+localized download link immediately below the main title.
+
+Download links are publication elements, not source
+content. They are therefore absent from assembled
+documents.
+
+PDF generation remains independent of website generation.
+
+The suggested download filename is derived from the
+localized page title, independently of the stable
+server filename.

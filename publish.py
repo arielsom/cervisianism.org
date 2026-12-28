@@ -229,6 +229,40 @@ def child_navigation(lang, slug, titles):
 
     return '<ul>\n' + '\n'.join(items) + '\n</ul>'
 
+def pdf_download(lang, slug, destination, title):
+    if slug == '.':
+        return ''
+
+    filename = Path(slug).name + '.pdf'
+    pdf = destination / lang / slug / filename
+
+    if not pdf.is_file():
+        return ''
+
+    label = LOCALIZATION[lang]['website']['download_pdf']
+
+    download_name = re.sub(r'[<>:"/\\|?*]', '-', title) + '.pdf'
+
+    return (
+        f'<p><a href="{escape(filename, quote=True)}" '
+        f'download="{escape(download_name, quote=True)}">'
+        f'{escape(label)}</a></p>'
+    )
+
+def insert_pdf_download(body, download):
+    if not download:
+        return body
+
+    match = re.search(r'</h1>', body, re.IGNORECASE)
+
+    if match:
+        return (
+            body[:match.end()]
+            + '\n' + download + '\n'
+            + body[match.end():]
+        )
+
+    return download + '\n' + body
 
 def website(destination):
     from html import unescape
@@ -285,7 +319,10 @@ def website(destination):
             lang=lang,
             title=escape(titles[lang, slug]),
             breadcrumbs=breadcrumbs(lang, slug, titles),
-            content=bodies[lang, slug],
+            content=insert_pdf_download(
+                bodies[lang, slug],
+                pdf_download(lang, slug, destination, titles[lang, slug])
+            ),
             children=child_navigation(lang, slug, titles),
             language_switch=language_switch,
         )
