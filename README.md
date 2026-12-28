@@ -37,7 +37,7 @@ python publish.py document content/applications/relieve-stress-related-pain/READ
 python publish.py website
 ```
 
-Review generated outputs, check Git diff, commit sources, reviewed translation registry and intended publication outputs, then push. GitHub Pages serves `docs/` (check repository Pages settings if deployment fails). PDF download links are not yet automatically generated at the documentation baseline. Website publication does not rebuild PDFs or remove obsolete pages.
+Review generated outputs, check Git diff, commit sources, reviewed translation registry and intended publication outputs, then push. GitHub Pages serves `docs/` (check repository Pages settings if deployment fails). Website publication detects existing PDFs and generates localized download links. Website publication does not rebuild PDFs or remove obsolete pages.
 
 ## Editing and translating
 
@@ -51,3 +51,7 @@ python translations.py status --languages en fr
 ```
 
 The last sync example is the homepage. Do not include `README` or a language suffix in IDs. Sync records hashes, not translations. Rebuild affected applications after editing included assets, even if the application source itself did not change.
+
+## Regression tests
+
+Run `python -m unittest discover -s tests -v` before merging infrastructure changes. Install Pandoc for the full suite. See the maintenance guide for manual PDF checks.
