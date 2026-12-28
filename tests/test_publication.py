@@ -1,0 +1,115 @@
+"""Regression tests using isolated source and output trees."""
+import shutil
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import publish
+
+
+class Fixture(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+
+    def source(self, name, text):
+        path = self.root / "content" / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+        return path
+
+
+class NavigationTests(Fixture):
+    def test_discovery_and_parents(self):
+        path = self.source("technology/techniques/wiping.fr.md", "# Essuyage")
+        self.source("ignored.es.md", "# Ignored")
+        with patch.object(publish, "ROOT", self.root):
+            pages = publish.add_parent_pages(publish.discover_pages())
+        self.assertEqual(pages["fr", "technology/techniques/wiping"], path)
+        self.assertIsNone(pages["fr", "technology"])
+        self.assertIsNone(pages["fr", "."])
+        self.assertFalse(any(lang == "es" for lang, slug in pages))
+
+    def test_navigation(self):
+        titles = {("fr", "."): "Accueil", ("fr", "technology"): "Technologie",
+                  ("fr", "technology/a"): "Zèbre", ("fr", "technology/b"): "A & B"}
+        self.assertEqual(publish.default_title("technology", "fr"), "Technologie")
+        self.assertEqual(publish.page_url("fr", "."), "/fr/")
+        self.assertIn("Accueil", publish.breadcrumbs("fr", "technology/a", titles))
+        self.assertEqual(publish.breadcrumbs("fr", ".", titles), "")
+        nav = publish.child_navigation("fr", "technology", titles)
+        self.assertLess(nav.index("A &amp; B"), nav.index("Zèbre"))
+
+    def test_download(self):
+        self.assertEqual(publish.pdf_download("fr", "app", self.root, "Titre"), "")
+        folder = self.root / "fr" / "app"
+        folder.mkdir(parents=True)
+        (folder / "app.pdf").touch()
+        link = publish.pdf_download("fr", "app", self.root, "Titre : essai")
+        self.assertIn('href="app.pdf"', link)
+        self.assertIn('download="Titre - essai.pdf"', link)
+        self.assertIn("Télécharger le PDF", link)
+        self.assertEqual(publish.insert_pdf_download("<h1>T</h1><p>B</p>", link),
+                         "<h1>T</h1>\n" + link + "\n<p>B</p>")
+        self.assertEqual(publish.insert_pdf_download("body", link), link + "\nbody")
+
+
+@unittest.skipUnless(shutil.which("pandoc"), "Pandoc not installed")
+class AssemblyTests(Fixture):
+    def test_nested_include_and_override(self):
+        self.source("techniques/leaf.en.md", "# Leaf\n\n## Details\n")
+        self.source("middle.en.md", "# Middle\n\n{{include:2 techniques/leaf.en.md | New title}}\n")
+        root = self.source("README.en.md", "# Root\n\n{{include:3 middle.en.md}}\n")
+        doc = publish.assemble(root)
+        middle = doc["blocks"][1]["c"][1]
+        leaf = middle[1]["c"][1]
+        self.assertEqual(middle[0]["c"][0], 3)
+        self.assertEqual(leaf[0]["c"][0], 4)
+        self.assertEqual(leaf[1]["c"][0], 5)
+        self.assertEqual(leaf[0]["c"][2][0]["c"], "New")
+
+    def test_invalid_includes(self):
+        for body in ("{{include:1 README.en.md}}", "{{include:7 other.en.md}}",
+                     "{{include:6 other.en.md}}"):
+            with self.subTest(body=body):
+                self.source("other.en.md", "# Other\n\n## Details\n")
+                root = self.source("README.en.md", "# Root\n\n" + body + "\n")
+                with self.assertRaises(ValueError):
+                    publish.assemble(root)
+
+    def test_website(self):
+        self.source("README.en.md", "# Home\n")
+        self.source("README.fr.md", "# Accueil\n")
+        self.source("technology/item.fr.md", "# Élément\n")
+        (self.root / "templates").mkdir()
+        shutil.copy(publish.ROOT / "templates/page.html", self.root / "templates/page.html")
+        (self.root / "static").mkdir()
+        output = self.root / "out"
+        with patch.object(publish, "ROOT", self.root):
+            publish.website(output)
+        home = (output / "en/index.html").read_text(encoding="utf-8")
+        self.assertLess(home.index('href="/fr/"'), home.index("<h1"))
+        tech = (output / "fr/technology/index.html").read_text(encoding="utf-8")
+        self.assertIn("Technologie", tech)
+        self.assertIn('href="/fr/technology/item/"', tech)
+        self.assertNotIn('lang="en"', tech)
+
+    def test_localized_tex(self):
+        for lang, label, continued in (("en", "TECHNIQUE", "continued"),
+                                        ("fr", "TECHNIQUE", "suite")):
+            with self.subTest(lang=lang):
+                self.source(f"techniques/item.{lang}.md", "# Item\n\nText.\n")
+                root = self.source(f"README.{lang}.md",
+                                   f"# Book\n\n{{{{include:3 techniques/item.{lang}.md}}}}\n")
+                output = self.root / f"book.{lang}.tex"
+                subprocess.run([__import__("sys").executable, str(publish.ROOT / "publish.py"),
+                                "document", str(root), str(output)], check=True)
+                tex = output.read_text(encoding="utf-8")
+                self.assertIn(r"\begin{technologybox}{" + label + "}{Item}{" + continued + "}", tex)
+
+
+if __name__ == "__main__":
+    unittest.main()
