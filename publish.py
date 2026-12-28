@@ -13,13 +13,26 @@ READER = 'markdown-smart-auto_identifiers-yaml_metadata_block-implicit_figures'
 
 
 def pandoc(args, data):
+    """Run Pandoc with UTF-8 input and return stdout. Raise on nonzero exit."""
     return subprocess.run(['pandoc', *args], input=data, encoding='utf-8',
                           stdout=subprocess.PIPE, check=True).stdout
 
 
 
 def assemble(path, base=1, stack=()):
-    """Expand standalone includes with explicit heading levels."""
+    """Recursively expand standalone includes into a Pandoc JSON document.
+
+    Args:
+        path: Source Markdown path.
+        base: Output heading level corresponding to source H1.
+        stack: Resolved ancestor paths for cycle detection.
+
+    Returns:
+        Document AST with included blocks wrapped in semantic Divs.
+        Included metadata is not merged.
+
+    Raises:
+        ValueError: Cycle, malformed include, invalid title override or heading overflow."""
     path = path.resolve()
 
     if path in stack:
@@ -120,6 +133,7 @@ def assemble(path, base=1, stack=()):
 
 
 def render(doc, fmt):
+    """Render a Pandoc JSON document to the requested format without wrapping."""
     return pandoc(['-f', 'json', '-t', fmt, '--wrap=none'], json.dumps(doc))
 
 
@@ -133,6 +147,10 @@ LANGUAGES = {
 }
 
 def discover_pages():
+    """Map (language, content ID) to source paths; reject duplicate IDs.
+
+    README sources represent their containing directory; the root ID is '.'.
+    Only languages enabled in localization.json are published."""
     content = ROOT / 'content'
     pages = {}
 
@@ -164,13 +182,14 @@ def discover_pages():
 
 
 def page_url(lang, slug):
+    """Return a root-relative URL for a language and content ID."""
     if slug == '.':
         return f'/{lang}/'
     return f'/{lang}/{slug}/'
 
 
 def add_parent_pages(pages):
-    """Create implicit index pages for missing ancestors."""
+    """Add missing ancestor index pages in place, using None for implicit sources."""
     for lang, slug in list(pages):
         for parent in Path(slug).parents:
             pages.setdefault((lang, parent.as_posix()), None)
@@ -179,6 +198,7 @@ def add_parent_pages(pages):
 
 
 def default_title(slug, lang):
+    """Return a localized directory title or a humanized final path segment."""
     name = Path(slug).name
 
     return LOCALIZATION[lang]['navigation'].get(
@@ -187,11 +207,15 @@ def default_title(slug, lang):
     )
 
 def page_link(lang, slug, title):
+    """Return an HTML link with escaped URL and title."""
     url = escape(page_url(lang, slug), quote=True)
     return f'<a href="{url}">{escape(title)}</a>'
 
 
 def breadcrumbs(lang, slug, titles):
+    """Render ancestor links and current title; omit navigation on homepages.
+
+    titles maps (language, content ID) to plain-text page titles."""
     if slug == '.':
         return ''
 
@@ -209,6 +233,7 @@ def breadcrumbs(lang, slug, titles):
 
 
 def child_navigation(lang, slug, titles):
+    """Render immediate same-language children sorted by case-folded title."""
     children = [
         (child, title)
         for (language, child), title in titles.items()
@@ -230,6 +255,10 @@ def child_navigation(lang, slug, titles):
     return '<ul>\n' + '\n'.join(items) + '\n</ul>'
 
 def pdf_download(lang, slug, destination, title):
+    """Return a localized download link if the slug-named PDF exists in destination.
+
+    The suggested filename uses the page title; the server filename stays stable.
+    Root pages are excluded. PDF freshness is not checked."""
     if slug == '.':
         return ''
 
@@ -250,6 +279,7 @@ def pdf_download(lang, slug, destination, title):
     )
 
 def insert_pdf_download(body, download):
+    """Insert download HTML after the first H1, or before content if absent."""
     if not download:
         return body
 
@@ -265,6 +295,10 @@ def insert_pdf_download(body, download):
     return download + '\n' + body
 
 def website(destination):
+    """Publish HTML and static assets into destination.
+
+    Collect titles before generating navigation. Existing PDFs are preserved;
+    obsolete output files are not removed."""
     from html import unescape
 
     template = Template(
@@ -338,6 +372,7 @@ def website(destination):
 
 
 def main():
+    """Dispatch website or document publication; PDF/TEX receive localized metadata and layout options."""
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
     web = sub.add_parser('website')
