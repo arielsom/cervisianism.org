@@ -24,7 +24,7 @@ return {
 }
 ```
 
-`Meta` selects the translation table using `meta.lang`, with English fallback. Explicit pass ordering ensures the language is selected before Div processing. `Div` recognizes `.table-of-contents`, `.demonstration`, and included `.techniques`/`.exercises`. Other Divs remain unchanged. The TOC marker becomes `\\clearpage` and `\\tableofcontents` in Lua source. Technology blocks become raw begin/end commands around their existing content. The first heading provides the continuation title; it remains in the content so it can appear in the TOC. Adjacent paragraphs receive extra vertical space. `Header` turns H1 into a centered title and inserts a page break before H2. H3-H5 are rendered normally by Pandoc. Returning nil leaves an element unchanged; returning a list replaces it with those blocks.
+`Meta` reads the required `publication-labels` metadata supplied by Python from `localization.json`. Missing labels are errors. Explicit pass ordering ensures labels are loaded before Div processing. Native Pandoc language metadata is separate. `Div` recognizes `.table-of-contents`, `.demonstration`, and included `.techniques`/`.exercises`. Other Divs remain unchanged. The TOC marker becomes `\\clearpage` and `\\tableofcontents` in Lua source. Technology blocks become raw begin/end commands around their existing content. The first heading provides the continuation title; it remains in the content so it can appear in the TOC. Adjacent paragraphs receive extra vertical space. `Header` turns H1 into a centered title and inserts a page break before H2. H3-H5 are rendered normally by Pandoc. Returning nil leaves an element unchanged; returning a list replaces it with those blocks.
 
 The interface between Lua and TeX is a three-argument environment in the localized version:
 
@@ -61,15 +61,13 @@ Slow builds: every parse/render invokes Pandoc; the same asset may be parsed ind
 
 ## Extending the system
 
-New technology: add a language-suffixed file in the appropriate category, follow its heading convention, include it explicitly in applications where useful, and review translations. New application: create a directory with README language versions; assemble and publish as above. No manifest registration needed. New language: add its display name to `publish.py` LANGUAGES, update the Lua translation table, verify TeX language support and root language selection if desired, extend glossary/style guidance, and review the status language set. Do not translate IDs. Verify website navigation and PDF independently.
-
-Future PDF download links should be website-only, localized, conditional on the corresponding PDF existing, and placed near the application title. Decide how preview builds discover published PDFs before implementing this. Avoid embedding self-download links in source manuscripts. Document any new convention here and in the README.
+New technology: add a language-suffixed file in the appropriate category, follow its heading convention, include it explicitly in applications where useful, and review translations. New application: create a directory with README language versions; assemble and publish as above. No manifest registration needed. New language: add a complete entry to `localization.json`, verify TeX language support and update the static root language selection if desired, extend glossary/style guidance, and review the independent expected translation language set in `translations.py`. Do not translate IDs. Verify website navigation and PDF independently.
 
 ## Release checklist and documentation baseline
 
 Review source changes and translation status; assemble affected applications; generate both PDFs after shared changes; review representative pages and all expected sections; regenerate website; inspect preview and actual output; remove obsolete files deliberately; commit and push. Use Git history to recover previous sources and code, not generated files as editorial originals.
 
-This guide describes the repository as inspected around the first French PDF publication, with the localized Lua/TeX changes reconstructed from the successful French build and maintainer edits. The latest local edits were not independently fetched or executed for this guide. Verify exact code if it differs. No dependency versions were captured, no automated regression suite is claimed, and the planned download-link feature is not yet implemented. Update this documentation alongside architectural changes; record why, not merely what changed.
+Update this guide alongside architectural changes; record why, not merely what changed.
 
 ## Publication localization
 
@@ -109,3 +107,13 @@ under website.download_pdf for each language.
 The publisher does not check whether an existing PDF
 is up to date with its Markdown sources. Regenerating
 outdated PDFs remains the maintainer's responsibility.
+
+The link appears after the first H1 (or before the body if there is no H1). The server filename is the stable content slug; the suggested download filename uses the localized page title. Language switches appear above breadcrumbs and content.
+
+## Regression tests
+
+From the repository root, run `python -m unittest discover -s tests -v`. Tests use temporary fixtures rather than modifying published content. Pandoc-dependent tests are skipped if Pandoc is unavailable; install it for a complete run. TeX generation tests do not require compiling a PDF. Continue to review actual PDFs after shared formatting changes.
+
+## Known working toolchain
+
+Record the output of `python --version`, `pandoc --version`, and `xelatex --version` after a successful local validation. These are known working versions, not strict pins.
