@@ -23,6 +23,6 @@ It's the instrument through which we experience existence. Normal engineers his 
 
 It turns out that engineering our minds radically changes what we want. Changing what we want changes what we become. Scale that up and you're changing Normal. And with that, the future.
 
-**5. And now...**
+**4. And now...**
 
 So, to all the doomers, and to all those who think we're stuck with today's Normal: hold my beer.
