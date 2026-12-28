@@ -123,11 +123,14 @@ def render(doc, fmt):
     return pandoc(['-f', 'json', '-t', fmt, '--wrap=none'], json.dumps(doc))
 
 
-LANGUAGES = {
-    'en': 'English',
-    'fr': 'Français',
-}
+LOCALIZATION = json.loads(
+    (ROOT / 'localization.json').read_text(encoding='utf-8')
+)
 
+LANGUAGES = {
+    lang: labels['name']
+    for lang, labels in LOCALIZATION.items()
+}
 
 def discover_pages():
     content = ROOT / 'content'
@@ -175,9 +178,13 @@ def add_parent_pages(pages):
     return pages
 
 
-def default_title(slug):
-    return Path(slug).name.replace('-', ' ').capitalize()
+def default_title(slug, lang):
+    name = Path(slug).name
 
+    return LOCALIZATION[lang]['navigation'].get(
+        name,
+        name.replace('-', ' ').capitalize()
+    )
 
 def page_link(lang, slug, title):
     url = escape(page_url(lang, slug), quote=True)
@@ -239,7 +246,7 @@ def website(destination):
         lang, slug = key
 
         if source is None:
-            title = default_title(slug)
+            title = default_title(slug, lang)
             body = f'<h1>{escape(title)}</h1>'
         else:
             doc = assemble(source)
@@ -249,7 +256,7 @@ def website(destination):
                 r'<h1[^>]*>(.*?)</h1>', body, re.DOTALL
             )
 
-            title = match.group(1) if match else default_title(slug)
+            title = match.group(1) if match else default_title(slug, lang)
             title = unescape(re.sub(r'<[^>]+>', '', title))
 
         titles[key] = title
@@ -312,6 +319,16 @@ def main():
         if args.output.suffix.lower() in ('.pdf', '.tex'):
             lang = args.source.stem.rsplit('.', 1)[-1]
 
+            if lang not in LOCALIZATION:
+                raise ValueError(f'Unsupported publication language: {lang}')
+
+            assembled['meta']['publication-labels'] = {
+                't': 'MetaMap',
+                'c': {
+                    key: {'t': 'MetaString', 'c': value}
+                    for key, value in LOCALIZATION[lang]['pdf'].items()
+                }
+            }
             options += [
                 '-M', f'lang={lang}',
                 '--pdf-engine', args.pdf_engine,

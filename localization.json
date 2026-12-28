@@ -1,0 +1,36 @@
+{
+    "en": {
+        "name": "English",
+        "navigation": {
+            "applications": "Applications",
+            "technology": "Technology",
+            "techniques": "Techniques",
+            "exercises": "Exercises",
+            "models": "Models",
+            "methodology": "Methodology"
+        },
+        "pdf": {
+            "demonstration": "DEMONSTRATION",
+            "technique": "TECHNIQUE",
+            "exercise": "EXERCISE",
+            "continued": "continued"
+        }
+    },
+    "fr": {
+        "name": "Français",
+        "navigation": {
+            "applications": "Applications",
+            "technology": "Technologie",
+            "techniques": "Techniques",
+            "exercises": "Exercices",
+            "models": "Modèles",
+            "methodology": "Méthodologie"
+        },
+        "pdf": {
+            "demonstration": "DÉMONSTRATION",
+            "technique": "TECHNIQUE",
+            "exercise": "EXERCICE",
+            "continued": "suite"
+        }
+    }
+}

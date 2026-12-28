@@ -1,20 +1,4 @@
-
-local translations = {
-    en = {
-        demonstration = "DEMONSTRATION",
-        technique = "TECHNIQUE",
-        exercise = "EXERCISE",
-        continued = "continued"
-    },
-    fr = {
-        demonstration = "DÉMONSTRATION",
-        technique = "TECHNIQUE",
-        exercise = "EXERCICE",
-        continued = "suite"
-    }
-}
-
-local labels = translations.en
+local labels = {}
 
 local function latex(text)
     return pandoc.RawBlock("latex", text)
@@ -29,8 +13,24 @@ local function latex_title(inlines)
 end
 
 function Meta(meta)
-    local lang = pandoc.utils.stringify(meta.lang or "en")
-    labels = translations[lang] or translations.en
+    local source = meta["publication-labels"]
+
+    if not source then
+        error("Missing publication-labels metadata")
+    end
+
+    for _, key in ipairs({
+        "demonstration",
+        "technique",
+        "exercise",
+        "continued"
+    }) do
+        if not source[key] then
+            error("Missing publication label: " .. key)
+        end
+
+        labels[key] = pandoc.utils.stringify(source[key])
+    end
 end
 
 function Div(el)

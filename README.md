@@ -1,0 +1,53 @@
+# Cervisianism — repository guide
+
+This repository publishes multilingual content for cervisianism.org as HTML and downloadable books. Markdown is the editable source; generated HTML and PDFs are publication outputs, not manuscripts. The project is an open-source exploration of developing the mind and its implications for the future. Keep the infrastructure small enough for one part-time maintainer.
+
+Read [architecture](documentation/architecture.md) for the design and [maintenance](documentation/maintenance.md) for internals and recovery procedures.
+
+## Setup
+
+Clone the repository. Install Python 3, Pandoc and a TeX distribution providing XeLaTeX (MiKTeX on Windows has been used). The Python scripts use the standard library; no pip dependencies are required. Git and a text editor are sufficient for editing. Save sources as UTF-8. On Windows, Pandoc can be installed with `winget install --id JohnMacFarlane.Pandoc -e`. Restart PowerShell after installation if PATH has changed. MiKTeX may need to install packages on first use; check its console for updates and package errors.
+
+From the repository root, check `python --version`, `pandoc --version`, `xelatex --version`. Record working versions when troubleshooting; exact dependency versions are not pinned.
+
+## Everyday commands
+
+All examples run from the repository root in PowerShell (also valid in most shells).
+
+```powershell
+python translations.py status --languages en fr
+python publish.py website --output preview
+python -m http.server 8000 --directory preview
+```
+
+Open http://localhost:8000/en/ or /fr/. Stop the server with Ctrl+C. Regenerate and refresh to see changes. `preview/` is disposable and should remain ignored by Git.
+
+Build a readable assembled manuscript or intermediate LaTeX for debugging:
+
+```powershell
+python publish.py document content/applications/relieve-stress-related-pain/README.en.md preview/pain-assembled.md
+python publish.py document content/applications/relieve-stress-related-pain/README.en.md preview/pain-assembled.tex
+```
+
+Publish the books explicitly:
+
+```powershell
+python publish.py document content/applications/relieve-stress-related-pain/README.en.md docs/en/applications/relieve-stress-related-pain/relieve-stress-related-pain.pdf
+python publish.py document content/applications/relieve-stress-related-pain/README.fr.md docs/fr/applications/relieve-stress-related-pain/relieve-stress-related-pain.pdf
+python publish.py website
+```
+
+Review generated outputs, check Git diff, commit sources, reviewed translation registry and intended publication outputs, then push. GitHub Pages serves `docs/` (check repository Pages settings if deployment fails). PDF download links are not yet automatically generated at the documentation baseline. Website publication does not rebuild PDFs or remove obsolete pages.
+
+## Editing and translating
+
+Edit `content/`, not `docs/`. Consult `translation/glossary.md` and `translation/style-guide.md`. Edit whichever language is appropriate; review corresponding versions and record equivalence only after review:
+
+```powershell
+python translations.py sync technology/techniques/wiping
+python translations.py sync applications/relieve-stress-related-pain
+python translations.py sync "."
+python translations.py status --languages en fr
+```
+
+The last sync example is the homepage. Do not include `README` or a language suffix in IDs. Sync records hashes, not translations. Rebuild affected applications after editing included assets, even if the application source itself did not change.
