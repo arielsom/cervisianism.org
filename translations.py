@@ -11,6 +11,9 @@ LANGUAGES = ('en', 'fr', 'es')
 
 
 def discover(root):
+    """Map content IDs to language/hash pairs, independent of publication languages.
+
+    Hash UTF-8 text after universal newline normalization; reject duplicate IDs."""
     pages = {}
     for path in sorted((root / 'content').rglob('*.md')):
         match = re.fullmatch(r'(.+)\.([a-z]{2,3}(?:-[A-Za-z0-9]+)?)\.md', path.name)
@@ -29,6 +32,7 @@ def discover(root):
 
 
 def load(path):
+    """Load the version-1 synchronization registry, or return an empty baseline."""
     if not path.exists():
         return {}
     data = json.loads(path.read_text(encoding='utf-8'))
@@ -38,6 +42,10 @@ def load(path):
 
 
 def status(pages, baseline, languages):
+    """Print differences from reviewed hashes and expected languages.
+
+    Return 1 when review or missing sources remain, otherwise 0.
+    Hash equality is not a semantic translation check."""
     pending = False
     for slug in sorted(pages.keys() | baseline.keys()):
         current = pages.get(slug, {})
@@ -69,6 +77,10 @@ def status(pages, baseline, languages):
 
 
 def main():
+    """Dispatch status or explicit synchronization of all versions of one ID.
+
+    Sync requires at least two versions and replaces the registry via a temporary file.
+    Return 0 for success, 1 for pending status, or 2 for handled errors."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=ROOT)
     sub = parser.add_subparsers(dest='command', required=True)
