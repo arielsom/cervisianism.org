@@ -116,4 +116,12 @@ From the repository root, run `python -m unittest discover -s tests -v`. Tests u
 
 ## Known working toolchain
 
-Record the output of `python --version`, `pandoc --version`, and `xelatex --version` after a successful local validation. These are known working versions, not strict pins.
+Baseline recorded 2026-12-28 on Windows:
+
+- Python 3.14.0
+- Pandoc 3.15 (embedded Lua 5.4)
+- MiKTeX 26.5, MiKTeX-XeTeX 4.18
+
+All ten regression tests passed in 4.336 seconds with Python and Pandoc above. XeLaTeX availability was confirmed separately; PDF compilation was not part of this test run. These versions are reference versions, not strict pins. After toolchain installation or PATH changes, restart PowerShell before checking executable availability.
+
+Use `python --version`, `pandoc --version`, and `xelatex --version` to record subsequent validated environments.
