@@ -10,6 +10,33 @@ Clone the repository. Install Python 3, Pandoc and a TeX distribution providing 
 
 From the repository root, check `python --version`, `pandoc --version`, `xelatex --version`. Record working versions when troubleshooting; exact dependency versions are not pinned.
 
+## Optional Mermaid diagrams
+
+Install a supported Node.js LTS release and npm, then run:
+
+```powershell
+npm install -g @mermaid-js/mermaid-cli
+mmdc --version
+```
+
+Mermaid CLI uses Puppeteer/Chromium; allow its browser installation and check
+the CLI installation instructions if the browser cannot start:
+https://github.com/mermaid-js/mermaid-cli
+
+Restart the shell if PATH changes. Mermaid CLI is only needed when publishing
+HTML, PDF or LaTeX containing fenced `mermaid` blocks. Markdown assembly
+preserves the blocks. Use an optional fenced attribute such as
+`{.mermaid alt="Description of the diagram"}` for meaningful alternative text.
+
+HTML uses responsive SVG images; PDF/LaTeX uses high-resolution PNG images
+with a white background and neutral theme. Generated images live in a
+`diagrams/` directory beside the publication, named by source hash.
+Commit generated website images with HTML. Keep the PNG files beside
+intermediate LaTeX output for recompilation on the same machine; PDF embeds
+the images. Old generated images are not automatically removed.
+Review diagrams on a narrow screen and in the PDF; complex diagrams may
+need simplification. Labels are translated in localized Markdown sources.
+
 ## Everyday commands
 
 All examples run from the repository root in PowerShell (also valid in most shells).
