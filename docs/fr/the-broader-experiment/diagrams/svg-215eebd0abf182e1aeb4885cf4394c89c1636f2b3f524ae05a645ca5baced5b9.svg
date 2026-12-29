@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" font-family="sans-serif">
+ <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#222"/></marker><marker id="g" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#52735c"/></marker></defs>
+ <g fill="none" stroke="#222" stroke-width="1.5"><rect x="204" y="10" width="270" height="64" rx="5"/><rect x="204" y="118" width="270" height="64" rx="5"/><rect x="204" y="226" width="270" height="64" rx="5"/><path d="M339 74V111 M339 182V219" marker-end="url(#a)"/></g>
+ <g text-anchor="middle" font-size="16" fill="#222"><text x="339" y="47">Circonstances extérieures</text><text x="339" y="155">Esprit</text><text x="339" y="263">Expérience de l’existence</text></g>
+ <g fill="#dce9df" stroke="#52735c"><rect x="5" y="15" width="154" height="54" rx="27"/><rect x="5" y="123" width="154" height="54" rx="27"/></g>
+ <g text-anchor="middle" font-size="13" fill="#234332"><text x="82" y="37">Transformer</text><text x="82" y="53">notre existence</text><text x="82" y="145">Transformer</text><text x="82" y="161">l’instrument</text></g>
+ <g fill="none" stroke="#52735c" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"><path d="M159 42H197"/><path d="M159 150H197"/></g>
+</svg>

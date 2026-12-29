@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 285" font-family="sans-serif" fill="#222">
+ <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#222"/></marker></defs>
+ <g fill="none" stroke="#222" stroke-width="1.4"><rect x="55" y="8" width="250" height="88" rx="6"/><rect x="55" y="196" width="250" height="82" rx="6"/><g stroke-dasharray="5 4" marker-end="url(#a)"><path d="M82 96V190"/><path d="M278 196V102"/></g></g>
+ <g text-anchor="middle"><text x="180" y="30" font-size="14" font-weight="bold">Individual development</text><text x="180" y="54" font-size="12">Capabilities</text><text x="180" y="69" font-size="12">Aspirations</text><text x="180" y="84" font-size="12">Behaviour</text><text x="180" y="218" font-size="14" font-weight="bold">Collective development</text><text x="180" y="241" font-size="12">Shared aspirations</text><text x="180" y="256" font-size="12">Social practices</text><text x="180" y="271" font-size="12">Culture</text></g>
+ <g font-size="12"><text x="94" y="130">Contributions</text><text x="94" y="145">to cultural</text><text x="94" y="160">evolution</text><g text-anchor="end"><text x="266" y="130">New opportunities</text><text x="266" y="145">for individual</text><text x="266" y="160">development</text></g></g>
+</svg>
