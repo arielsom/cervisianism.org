@@ -11,6 +11,7 @@ There are two feedback loops: applications exercise and improve technology; deve
 ```text
 content/
   README.en.md / README.fr.md
+  about-this-material.en.md / about-this-material.fr.md
   applications/relieve-stress-related-pain/README.en.md (and .fr.md)
   technology/
     techniques/
@@ -69,6 +70,8 @@ Assembly is independent of output format. Pandoc handles parsing and rendering; 
 Language-first URLs, stable untranslated slugs, `index.html` in each directory. Example: `/fr/technology/techniques/wiping/`. Publish every discovered source in supported languages. Missing directory entry pages are generated automatically from folder names; a README supplies editorial content/title when needed. Immediate child links are generated alphabetically by title, breadcrumbs use actual ancestor titles, and language switches appear only where a counterpart exists. Applications are assembled as continuous pages; technology assets are also independently accessible.
 
 Automatic navigation is the default, editorial navigation an exception. No separate manifest, manually maintained navigation tree, publication exclusion mechanism or custom sorting yet. Original reusable visual assets belong in `assets/` and are not automatically published. Web-ready derivatives belong in `static/`. Static files are copied from `static/`; root language redirection lives there. The HTML template is intentionally minimal. Generated directory titles use localization.json, with a humanized slug fallback. Language switches precede breadcrumbs and content.
+
+The About this material page is ordinary multilingual content. Every generated page links to its same-language version in a website-only footer when that version exists. The footer label comes from the page title, avoiding duplicate translations. The homepage also lists it through normal child navigation. The footer is not part of assembly or PDF generation.
 
 PDFs live beside their application HTML with the slug as filename. Versions are inside the document rather than in public filenames. Generate PDFs explicitly; a website build should not unexpectedly trigger expensive TeX builds. Download links are generated for existing PDFs.
 

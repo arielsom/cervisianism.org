@@ -84,6 +84,9 @@ class AssemblyTests(Fixture):
         self.source("README.en.md", "# Home\n")
         self.source("README.fr.md", "# Accueil\n")
         self.source("technology/item.fr.md", "# Élément\n")
+        self.source("about-this-material.en.md", "# About this material\n")
+        self.source("about-this-material.fr.md", "# À propos de ce contenu\n")
+        self.source("applications/item.fr.md", "# Application\n")
         (self.root / "templates").mkdir()
         shutil.copy(publish.ROOT / "templates/page.html", self.root / "templates/page.html")
         (self.root / "static").mkdir()
@@ -96,6 +99,13 @@ class AssemblyTests(Fixture):
         self.assertIn("Technologie", tech)
         self.assertIn('href="/fr/technology/item/"', tech)
         self.assertNotIn('lang="en"', tech)
+        for path in output.rglob('index.html'):
+            lang = path.relative_to(output).parts[0]
+            html = path.read_text(encoding='utf-8')
+            label = 'About this material' if lang == 'en' else 'À propos de ce contenu'
+            self.assertIn(f'<footer><a href="/{lang}/about-this-material/">{label}</a></footer>', html)
+        about = (output / 'fr/about-this-material/index.html').read_text(encoding='utf-8')
+        self.assertIn('href="/en/about-this-material/" lang="en"', about)
 
     def test_localized_tex(self):
         for lang, label, continued in (("en", "TECHNIQUE", "continued"),
@@ -108,6 +118,7 @@ class AssemblyTests(Fixture):
                 subprocess.run([__import__("sys").executable, str(publish.ROOT / "publish.py"),
                                 "document", str(root), str(output)], check=True)
                 tex = output.read_text(encoding="utf-8")
+                self.assertNotIn('about-this-material', tex)
                 self.assertIn(r"\begin{technologybox}{" + label + "}{Item}{" + continued + "}", tex)
 
 

@@ -359,6 +359,11 @@ def website(destination):
             ),
             children=child_navigation(lang, slug, titles),
             language_switch=language_switch,
+            footer=(
+                '<hr>\n<footer>' + page_link(lang, 'about-this-material',
+                    titles[lang, 'about-this-material']) + '</footer>'
+                if (lang, 'about-this-material') in titles else ''
+            ),
         )
 
         output.write_text(html, encoding='utf-8')
