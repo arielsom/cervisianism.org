@@ -126,3 +126,11 @@ PDF generation remains independent of website generation.
 The suggested download filename is derived from the
 localized page title, independently of the stable
 server filename.
+
+## Mermaid diagrams
+
+Fenced Mermaid blocks remain authoritative Markdown. After recursive assembly, the HTML and PDF/LaTeX publication paths recursively replace Mermaid CodeBlocks in the Pandoc AST, including those inside included Divs. Markdown and other output formats retain the source. Mermaid CLI is resolved only when a diagram is encountered. HTML uses SVG with responsive sizing; LaTeX uses high-resolution PNG to avoid a separate SVG conversion dependency. Generated images are publication outputs, stored beside each page or document in diagrams/ with source-hash filenames. They are regenerated on publication, not manually maintained. Errors identify the enclosing source and diagram hash. No translation registry changes are needed beyond ordinary localized source hashes.
+
+### Static SVG assets
+
+Source-relative Markdown SVG images are resolved before inclusion, copied by content hash into each website page's diagrams directory, and passed to Pandoc as absolute paths for PDF/LaTeX. PDF publication requires rsvg-convert. Native SVG text is recommended; HTML foreignObject labels are not supported by the tested converter. Translation synchronization tracks Markdown only, so localized SVG changes require explicit review. Mermaid PDF images use 65% text width.

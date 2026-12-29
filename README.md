@@ -10,6 +10,50 @@ Clone the repository. Install Python 3, Pandoc and a TeX distribution providing 
 
 From the repository root, check `python --version`, `pandoc --version`, `xelatex --version`. Record working versions when troubleshooting; exact dependency versions are not pinned.
 
+## Optional Mermaid diagrams
+
+Install a supported Node.js LTS release and npm, then run:
+
+```powershell
+npm install -g @mermaid-js/mermaid-cli
+mmdc --version
+```
+
+Mermaid CLI uses Puppeteer/Chromium; allow its browser installation and check
+the CLI installation instructions if the browser cannot start:
+https://github.com/mermaid-js/mermaid-cli
+
+Restart the shell if PATH changes. Mermaid CLI is only needed when publishing
+HTML, PDF or LaTeX containing fenced `mermaid` blocks. Markdown assembly
+preserves the blocks. Use an optional fenced attribute such as
+`{.mermaid alt="Description of the diagram"}` for meaningful alternative text.
+
+HTML uses responsive SVG images; PDF/LaTeX uses high-resolution PNG images
+with a white background and neutral theme. Generated images live in a
+`diagrams/` directory beside the publication, named by source hash.
+Commit generated website images with HTML. Keep the PNG files beside
+intermediate LaTeX output for recompilation on the same machine; PDF embeds
+the images. Old generated images are not automatically removed.
+Review diagrams on a narrow screen and in the PDF; complex diagrams may
+need simplification. Labels are translated in localized Markdown sources.
+
+## Optional static SVG diagrams
+
+Store SVG files beside their Markdown source and reference them with ordinary
+Markdown images, e.g. `![Diagram](figure.en.svg)`. Paths are relative to the
+originating Markdown, including included assets. Use native SVG text rather
+than HTML foreignObject labels for PDF compatibility. Website publication
+copies SVGs into the page's diagrams directory; PDF publication requires
+rsvg-convert on PATH and delegates conversion to Pandoc.
+
+On Windows, install MSYS2 and, in its UCRT64 shell, update with
+`pacman -Syu` (restart and repeat if prompted), then install
+`pacman -S mingw-w64-ucrt-x86_64-librsvg`. Add the UCRT64 bin directory
+to PATH (default C:\\msys64\\ucrt64\\bin) and check `rsvg-convert --version`.
+No SVG converter is needed for website-only publication. Localize SVG labels
+alongside Markdown and review asset changes explicitly: translation hashes
+currently track Markdown, not SVG bytes.
+
 ## Everyday commands
 
 All examples run from the repository root in PowerShell (also valid in most shells).
