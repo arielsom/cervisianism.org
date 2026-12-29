@@ -146,6 +146,27 @@ class AssemblyTests(Fixture):
             plain = {"blocks": []}
             self.assertEqual(publish.render_mermaid(plain, self.root, "html5", root, "en"), plain)
 
+    def test_svg_included(self):
+        leaf = self.source("techniques/leaf.fr.md", "# Feuille\n\n![Étiquette](figure.svg)\n")
+        asset = leaf.parent / "figure.svg"
+        asset.write_text('<svg xmlns="http://www.w3.org/2000/svg"><text>Étiquette</text></svg>', encoding="utf-8")
+        root = self.source("README.fr.md", "# Livre\n\n{{include:2 techniques/leaf.fr.md}}\n")
+        doc = publish.assemble(root)
+        directory = self.root / "diagrams"
+        with patch.object(publish.shutil, "which", return_value=None):
+            html = publish.render(publish.publish_svg(publish.assemble(root), directory, "html5"), "html5")
+            self.assertIn("diagrams/svg-", html)
+            self.assertIn("max-width:100%", html)
+            self.assertEqual(next(directory.iterdir()).read_bytes(), asset.read_bytes())
+            with self.assertRaisesRegex(RuntimeError, "rsvg-convert"):
+                publish.publish_svg(doc, directory, "latex")
+        with patch.object(publish.shutil, "which", return_value="rsvg-convert"):
+            tex = publish.publish_svg(doc, directory, "latex")
+            self.assertIn(asset.as_posix(), str(tex))
+        asset.unlink()
+        with self.assertRaisesRegex(ValueError, "missing SVG"):
+            publish.assemble(root)
+
     def test_localized_tex(self):
         for lang, label, continued in (("en", "TECHNIQUE", "continued"),
                                         ("fr", "TECHNIQUE", "suite")):
