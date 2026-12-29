@@ -46,6 +46,23 @@ def assemble(path, base=1, stack=()):
         path.read_text(encoding='utf-8')
     ))
 
+    def resolve_svg(node):
+        """Resolve local SVG references before expanding nested includes."""
+        if isinstance(node, list):
+            return [resolve_svg(item) for item in node]
+        if not isinstance(node, dict):
+            return node
+        if node.get('t') == 'Image':
+            target = node['c'][2]
+            url = target[0]
+            if url.lower().endswith('.svg') and not url.startswith('/') and not re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:', url):
+                asset = (path.parent / url).resolve()
+                if not asset.is_file():
+                    raise ValueError(f'{path}: missing SVG asset {url}')
+                target[0] = asset.as_uri()
+        return {key: resolve_svg(value) for key, value in node.items()}
+
+    doc = resolve_svg(doc)
     blocks = []
 
     for block in doc['blocks']:
@@ -140,6 +157,35 @@ def render(doc, fmt):
     return pandoc(['-f', 'json', '-t', fmt, '--wrap=none'], json.dumps(doc))
 
 
+def publish_svg(doc, directory, fmt):
+    """Copy source-relative SVGs for HTML; delegate PDF conversion to Pandoc."""
+    from urllib.parse import urlparse, unquote
+    from urllib.request import url2pathname
+
+    def visit(node):
+        if isinstance(node, list):
+            return [visit(item) for item in node]
+        if not isinstance(node, dict):
+            return node
+        if node.get('t') == 'Image':
+            attrs, _, target = node['c']
+            if target[0].startswith('file:') and target[0].lower().endswith('.svg'):
+                asset = Path(url2pathname(urlparse(target[0]).path))
+                if fmt == 'html5':
+                    filename = 'svg-' + hashlib.sha256(asset.read_bytes()).hexdigest() + '.svg'
+                    directory.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(asset, directory / filename)
+                    target[0] = 'diagrams/' + filename
+                    attrs[2].append(['style', 'max-width:100%;height:auto'])
+                else:
+                    if not shutil.which('rsvg-convert'):
+                        raise RuntimeError(f'{asset}: PDF SVG conversion requires rsvg-convert on PATH')
+                    target[0] = asset.as_posix()
+        return {key: visit(value) for key, value in node.items()}
+
+    return visit(doc)
+
+
 def render_mermaid(doc, directory, fmt, source, lang):
     """Replace Mermaid blocks in a publication AST, including nested blocks.
 
@@ -185,7 +231,7 @@ def render_mermaid(doc, directory, fmt, source, lang):
                     f'<p><img src="diagrams/{filename}" alt="{escape(alt, quote=True)}" '
                     'style="max-width:100%;height:auto"></p>']}
             return {'t': 'Para', 'c': [{'t': 'Image', 'c': [
-                ['', [], []], [{'t': 'Str', 'c': alt}],
+                ['', [], [['width', '65%']]], [{'t': 'Str', 'c': alt}],
                 [target.resolve().as_posix(), '']]}]}
         return {key: visit(value) for key, value in node.items()}
 
@@ -386,6 +432,7 @@ def website(destination):
             doc = assemble(source)
             doc = render_mermaid(doc, destination / lang / slug / 'diagrams',
                                  'html5', source, lang)
+            doc = publish_svg(doc, destination / lang / slug / 'diagrams', 'html5')
             body = render(doc, 'html5')
 
             match = re.search(
@@ -465,6 +512,7 @@ def main():
 
             assembled = render_mermaid(assembled, args.output.parent / 'diagrams',
                                        'latex', args.source, lang)
+            assembled = publish_svg(assembled, args.output.parent / 'diagrams', 'latex')
             assembled['meta']['publication-labels'] = {
                 't': 'MetaMap',
                 'c': {
