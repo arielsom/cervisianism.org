@@ -118,6 +118,34 @@ class AssemblyTests(Fixture):
         about = (output / 'fr/about-this-material/index.html').read_text(encoding='utf-8')
         self.assertIn('href="/en/about-this-material/" lang="en"', about)
 
+    def test_mermaid_included(self):
+        self.source("techniques/leaf.en.md",
+                    "# Leaf\n\n```mermaid\nflowchart TD\n A --> B\n```\n")
+        root = self.source("README.en.md",
+                           "# Book\n\n{{include:2 techniques/leaf.en.md}}\n")
+        doc = publish.assemble(root)
+        self.assertIn("mermaid", publish.render(doc, "markdown"))
+        def fake_cli(args, **kwargs):
+            Path(args[args.index("-o") + 1]).write_bytes(b"image")
+        with patch.object(publish.shutil, "which", return_value="mmdc"), \
+             patch.object(publish.subprocess, "run", side_effect=fake_cli):
+            html_doc = publish.render_mermaid(doc, self.root / "diagrams",
+                                              "html5", root, "en")
+            tex_doc = publish.render_mermaid(doc, self.root / "diagrams",
+                                             "latex", root, "en")
+        html = publish.render(html_doc, "html5")
+        self.assertIn("diagrams/mermaid-", html)
+        self.assertIn("max-width:100%", html)
+        self.assertIn(".svg", html)
+        self.assertIn(".png", str(tex_doc))
+        self.assertEqual(len(list((self.root / "diagrams").iterdir())), 2)
+        self.assertIn("mermaid", publish.render(doc, "markdown"))
+        with patch.object(publish.shutil, "which", return_value=None):
+            with self.assertRaisesRegex(RuntimeError, "requires mmdc"):
+                publish.render_mermaid(doc, self.root, "html5", root, "en")
+            plain = {"blocks": []}
+            self.assertEqual(publish.render_mermaid(plain, self.root, "html5", root, "en"), plain)
+
     def test_localized_tex(self):
         for lang, label, continued in (("en", "TECHNIQUE", "continued"),
                                         ("fr", "TECHNIQUE", "suite")):
