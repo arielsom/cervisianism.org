@@ -43,6 +43,16 @@ class NavigationTests(Fixture):
         nav = publish.child_navigation("fr", "technology", titles)
         self.assertLess(nav.index("A &amp; B"), nav.index("Zèbre"))
 
+    def test_footer_navigation(self):
+        titles = {("en", "."): "Home", ("en", "about-this-material"): "About",
+                  ("en", "contact"): "Contact", ("fr", "contact"): "Contact"}
+        with patch.object(publish, "FOOTER_PAGES", ("about-this-material", "contact")):
+            self.assertEqual(publish.child_navigation("en", ".", titles), "")
+            footer = publish.footer_navigation("en", titles)
+            self.assertLess(footer.index("About"), footer.index("Contact"))
+            self.assertNotIn("about-this-material", publish.footer_navigation("fr", titles))
+            self.assertEqual(publish.footer_navigation("es", titles), "")
+
     def test_download(self):
         self.assertEqual(publish.pdf_download("fr", "app", self.root, "Titre"), "")
         folder = self.root / "fr" / "app"
@@ -104,6 +114,7 @@ class AssemblyTests(Fixture):
             html = path.read_text(encoding='utf-8')
             label = 'About this material' if lang == 'en' else 'À propos de ce contenu'
             self.assertIn(f'<footer><a href="/{lang}/about-this-material/">{label}</a></footer>', html)
+            self.assertEqual(html.count(f'href="/{lang}/about-this-material/"'), 1)
         about = (output / 'fr/about-this-material/index.html').read_text(encoding='utf-8')
         self.assertIn('href="/en/about-this-material/" lang="en"', about)
 

@@ -9,6 +9,7 @@ import subprocess
 from html import escape
 
 ROOT = Path(__file__).resolve().parent
+FOOTER_PAGES = ('about-this-material',)
 READER = 'markdown-smart-auto_identifiers-yaml_metadata_block-implicit_figures'
 
 
@@ -233,12 +234,13 @@ def breadcrumbs(lang, slug, titles):
 
 
 def child_navigation(lang, slug, titles):
-    """Render immediate same-language children sorted by case-folded title."""
+    """Render immediate same-language non-footer children sorted by case-folded title."""
     children = [
         (child, title)
         for (language, child), title in titles.items()
         if language == lang
         and child != slug
+        and child not in FOOTER_PAGES
         and Path(child).parent.as_posix() == slug
     ]
 
@@ -253,6 +255,16 @@ def child_navigation(lang, slug, titles):
     ]
 
     return '<ul>\n' + '\n'.join(items) + '\n</ul>'
+
+def footer_navigation(lang, titles):
+    """Render common website links in configured order, when localized."""
+    links = [
+        page_link(lang, slug, titles[lang, slug])
+        for slug in FOOTER_PAGES
+        if (lang, slug) in titles
+    ]
+    return '<hr>\n<footer>' + ' | '.join(links) + '</footer>' if links else ''
+
 
 def pdf_download(lang, slug, destination, title):
     """Return a localized download link if the slug-named PDF exists in destination.
@@ -359,11 +371,7 @@ def website(destination):
             ),
             children=child_navigation(lang, slug, titles),
             language_switch=language_switch,
-            footer=(
-                '<hr>\n<footer>' + page_link(lang, 'about-this-material',
-                    titles[lang, 'about-this-material']) + '</footer>'
-                if (lang, 'about-this-material') in titles else ''
-            ),
+            footer=footer_navigation(lang, titles),
         )
 
         output.write_text(html, encoding='utf-8')
