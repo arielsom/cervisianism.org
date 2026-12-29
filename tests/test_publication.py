@@ -43,6 +43,16 @@ class NavigationTests(Fixture):
         nav = publish.child_navigation("fr", "technology", titles)
         self.assertLess(nav.index("A &amp; B"), nav.index("Zèbre"))
 
+    def test_footer_navigation(self):
+        titles = {("en", "."): "Home", ("en", "about-this-material"): "About",
+                  ("en", "contact"): "Contact", ("fr", "contact"): "Contact"}
+        with patch.object(publish, "FOOTER_PAGES", ("about-this-material", "contact")):
+            self.assertEqual(publish.child_navigation("en", ".", titles), "")
+            footer = publish.footer_navigation("en", titles)
+            self.assertLess(footer.index("About"), footer.index("Contact"))
+            self.assertNotIn("about-this-material", publish.footer_navigation("fr", titles))
+            self.assertEqual(publish.footer_navigation("es", titles), "")
+
     def test_download(self):
         self.assertEqual(publish.pdf_download("fr", "app", self.root, "Titre"), "")
         folder = self.root / "fr" / "app"
@@ -84,6 +94,9 @@ class AssemblyTests(Fixture):
         self.source("README.en.md", "# Home\n")
         self.source("README.fr.md", "# Accueil\n")
         self.source("technology/item.fr.md", "# Élément\n")
+        self.source("about-this-material.en.md", "# About this material\n")
+        self.source("about-this-material.fr.md", "# À propos de ce contenu\n")
+        self.source("applications/item.fr.md", "# Application\n")
         (self.root / "templates").mkdir()
         shutil.copy(publish.ROOT / "templates/page.html", self.root / "templates/page.html")
         (self.root / "static").mkdir()
@@ -96,6 +109,14 @@ class AssemblyTests(Fixture):
         self.assertIn("Technologie", tech)
         self.assertIn('href="/fr/technology/item/"', tech)
         self.assertNotIn('lang="en"', tech)
+        for path in output.rglob('index.html'):
+            lang = path.relative_to(output).parts[0]
+            html = path.read_text(encoding='utf-8')
+            label = 'About this material' if lang == 'en' else 'À propos de ce contenu'
+            self.assertIn(f'<footer><a href="/{lang}/about-this-material/">{label}</a></footer>', html)
+            self.assertEqual(html.count(f'href="/{lang}/about-this-material/"'), 1)
+        about = (output / 'fr/about-this-material/index.html').read_text(encoding='utf-8')
+        self.assertIn('href="/en/about-this-material/" lang="en"', about)
 
     def test_localized_tex(self):
         for lang, label, continued in (("en", "TECHNIQUE", "continued"),
@@ -108,6 +129,7 @@ class AssemblyTests(Fixture):
                 subprocess.run([__import__("sys").executable, str(publish.ROOT / "publish.py"),
                                 "document", str(root), str(output)], check=True)
                 tex = output.read_text(encoding="utf-8")
+                self.assertNotIn('about-this-material', tex)
                 self.assertIn(r"\begin{technologybox}{" + label + "}{Item}{" + continued + "}", tex)
 
 
