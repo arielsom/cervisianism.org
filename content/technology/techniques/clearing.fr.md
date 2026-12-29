@@ -16,4 +16,4 @@ Si la zone concernée est douloureuse ou tendue, vous ressentirez peut-être un 
 
 ## En cas de difficulté
 
--
+–

@@ -6,7 +6,7 @@ Ajoutez progressivement de la complexité à votre respiration tout en maintenan
 
 ## Instructions
 
-Commencez par une respiration simple, puis donnez progressivement davantage de choses à faire à votre attention. Voici une progression possible :
+Commencez par une respiration simple, puis donnez progressivement davantage de choses à faire à votre attention. Voici une progression possible :
 
 1. Respirez lentement par le nez. Concentrez votre attention sur l’endroit où vous sentez entrer l’air frais.
 
@@ -34,7 +34,7 @@ Ne faites pas d’efforts excessifs pour les trouver. Continuez avec les étapes
 
 ### Vous perdez le fil du décompte ou des battements de votre cœur.
 
-Recommencez simplement. Garder le fil fait partie de ce que vous pratiquez.
+Recommencez simplement. Garder le fil fait partie de l’exercice.
 
 ### Vous vous embrouillez lorsque plusieurs choses se produisent en même temps.
 

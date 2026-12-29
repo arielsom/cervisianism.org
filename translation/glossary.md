@@ -6,7 +6,6 @@ Use the specified translations consistently. **Required** means the translation 
 
 | English | Français | Español | Usage | Notes |
 |---|---|---|---|---|
-| Mind-Fu | Mind-Fu | Mind-Fu | Required | Project name; never translate |
 | Module | module | módulo | Preferred | Use for a functional unit of the mind |
 | Signal | signal | señal | Preferred | Information noticed by a module |
 | Backlog | Backlog | Backlog | Required | Keep the software metaphor and capitalization |
@@ -15,7 +14,7 @@ Use the specified translations consistently. **Required** means the translation 
 | Attention | Attention | Atención | Required | Capitalized named notion; capacity for selecting what is foregrounded |
 | Intention | Intention | Intención | Required | Capitalized named notion; direction chosen by the person |
 | practice | pratique | práctica | Preferred | Prefer the noun of lived practice over training |
-| practitioner | pratiquant | practicante | Preferred | A person who practices Mind-Fu |
+| practitioner | pratiquant | practicante | Preferred | A person who practices the techniques |
 | mind | esprit | mente | Preferred | Use for the mind as the field a person observes and works with |
 | stress-related pain | douleur liée au stress | dolor relacionado con el estrés | Preferred | Pain that appears to be affected by stress; do not imply that it is imaginary or exclusively caused by stress |
 | pain point | zone douloureuse | punto doloroso | Preferred | A localized area of pain; not the business metaphor |

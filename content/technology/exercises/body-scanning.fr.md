@@ -2,7 +2,7 @@
 
 ## Résumé
 
-Déplacez délibérément votre attention à travers différentes parties de votre corps et observez ce que vous remarquez.
+Déplacez délibérément votre attention à travers différentes parties de votre corps et observez les sensations que vous percevez.
 
 ## Instructions
 
@@ -14,4 +14,4 @@ Avec la pratique, vous constaterez peut-être qu’il devient plus facile de por
 
 ## En cas de difficulté
 
--
+–

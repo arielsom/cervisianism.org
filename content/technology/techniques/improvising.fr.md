@@ -20,7 +20,7 @@ Vous produirez peut-être quelque chose que vous n’avez pas décidé consciemm
 
 ### Rien ne vient.
 
-N’attendez pas que quelque chose de spontané se produise avant de commencer. Commencez par faire quelque chose consciemment, puis décidez progressivement de moins en moins de ce qui vient ensuite. Gribouillez, puis cessez peu à peu de décider quoi dessiner ; parlez, puis cessez peu à peu de décider quoi dire ; bougez, puis cessez peu à peu de décider comment bouger ; ou utilisez une autre forme d’improvisation qui vous semble naturelle.
+N’attendez pas que quelque chose de spontané se produise avant de commencer. Commencez par faire quelque chose consciemment, puis décidez progressivement de moins en moins de ce qui vient ensuite. Gribouillez, puis cessez peu à peu de décider quoi dessiner ; parlez, puis cessez peu à peu de décider quoi dire ; bougez, puis cessez peu à peu de décider comment bouger ; ou utilisez une autre forme d’improvisation qui vous semble naturelle.
 
 ### Vous avez l’impression de tout inventer.
 
