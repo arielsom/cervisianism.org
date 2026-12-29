@@ -1,5 +1,7 @@
 """Local publisher. Requires Pandoc on PATH; PDF also requires a PDF engine."""
 import argparse
+import hashlib
+import tempfile
 import json
 from pathlib import Path
 import re
@@ -136,6 +138,58 @@ def assemble(path, base=1, stack=()):
 def render(doc, fmt):
     """Render a Pandoc JSON document to the requested format without wrapping."""
     return pandoc(['-f', 'json', '-t', fmt, '--wrap=none'], json.dumps(doc))
+
+
+def render_mermaid(doc, directory, fmt, source, lang):
+    """Replace Mermaid blocks in a publication AST, including nested blocks.
+
+    SVG is used for HTML; high-resolution PNG avoids SVG conversion tools
+    in the LaTeX pipeline. The original Markdown is never changed.
+    """
+    def visit(node):
+        if isinstance(node, list):
+            return [visit(item) for item in node]
+        if not isinstance(node, dict):
+            return node
+        if node.get('t') == 'CodeBlock' and 'mermaid' in node['c'][0][1]:
+            attrs, diagram = node['c']
+            digest = hashlib.sha256(diagram.encode('utf-8')).hexdigest()
+            extension = 'svg' if fmt == 'html5' else 'png'
+            filename = f'mermaid-{digest}.{extension}'
+            target = directory / filename
+            executable = shutil.which('mmdc')
+            if not executable:
+                raise RuntimeError(f'{source}: Mermaid diagram requires mmdc; '
+                                   'install @mermaid-js/mermaid-cli (see README).')
+            directory.mkdir(parents=True, exist_ok=True)
+            with tempfile.TemporaryDirectory() as temp:
+                input_path = Path(temp) / 'diagram.mmd'
+                input_path.write_text(diagram, encoding='utf-8')
+                rendered = Path(temp) / filename
+                args = [executable, '-i', str(input_path), '-o', str(rendered),
+                        '-t', 'neutral', '-b', 'white']
+                if extension == 'png':
+                    args += ['-s', '3']
+                try:
+                    subprocess.run(args, check=True, capture_output=True,
+                                   text=True, encoding='utf-8', errors='replace')
+                    if not rendered.is_file() or not rendered.stat().st_size:
+                        raise RuntimeError('renderer produced no image')
+                    shutil.copyfile(rendered, target)
+                except (OSError, subprocess.CalledProcessError, RuntimeError) as exc:
+                    detail = getattr(exc, 'stderr', None) or str(exc)
+                    raise RuntimeError(f'{source}: Mermaid diagram {digest[:12]}: {detail}') from exc
+            alt = dict(attrs[2]).get('alt', 'Diagramme' if lang == 'fr' else 'Diagram')
+            if fmt == 'html5':
+                return {'t': 'RawBlock', 'c': ['html',
+                    f'<p><img src="diagrams/{filename}" alt="{escape(alt, quote=True)}" '
+                    'style="max-width:100%;height:auto"></p>']}
+            return {'t': 'Para', 'c': [{'t': 'Image', 'c': [
+                ['', [], []], [{'t': 'Str', 'c': alt}],
+                [target.resolve().as_posix(), '']]}]}
+        return {key: visit(value) for key, value in node.items()}
+
+    return visit(doc)
 
 
 LOCALIZATION = json.loads(
@@ -330,6 +384,8 @@ def website(destination):
             body = f'<h1>{escape(title)}</h1>'
         else:
             doc = assemble(source)
+            doc = render_mermaid(doc, destination / lang / slug / 'diagrams',
+                                 'html5', source, lang)
             body = render(doc, 'html5')
 
             match = re.search(
@@ -407,6 +463,8 @@ def main():
             if lang not in LOCALIZATION:
                 raise ValueError(f'Unsupported publication language: {lang}')
 
+            assembled = render_mermaid(assembled, args.output.parent / 'diagrams',
+                                       'latex', args.source, lang)
             assembled['meta']['publication-labels'] = {
                 't': 'MetaMap',
                 'c': {
