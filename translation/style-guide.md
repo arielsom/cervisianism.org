@@ -5,7 +5,7 @@
 - Preserve the meaning, conceptual distinctions, rhythm, and directness of the source text.
 - Write natural target-language prose; do not imitate English syntax mechanically.
 - Use the glossary consistently. Locked terms must appear exactly as specified.
-- Keep `Mind-Fu`, version strings, URLs, filenames, code, and literal interface labels unchanged.
+- Keep Version strings, URLs, filenames, code, and literal interface labels unchanged.
 - Preserve headings as headings, lists as lists, and short callouts as short callouts.
 - When a source-language technique or named notion capitalizes its principal words, preserve that capitalization on the corresponding principal words in translation.
 - Preserve an en dash in an otherwise empty troubleshooting section so the section does not appear truncated.
@@ -19,7 +19,7 @@
 - Address the reader with **vous** unless the source text explicitly reproduces an informal dialogue.
 - Use French punctuation and spacing conventions, including a non-breaking space before `:`, `;`, `?`, and `!`.
 - Prefer active constructions. Avoid bureaucratic nominalizations.
-- Keep **Backlog** and **Mind-Fu** unchanged.
+- Keep **Backlog** unchanged.
 
 ## Spanish
 

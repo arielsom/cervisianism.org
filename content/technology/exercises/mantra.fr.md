@@ -6,7 +6,7 @@ Utilisez une phrase répétée pour maintenir plus facilement votre attention su
 
 ## Instructions
 
-Dans l’exercice Ligne de Basse, chanter en même temps ne montre pas seulement que vous pouvez suivre la basse : cela aide aussi à maintenir votre attention sur elle. Cet exercice explore cet aspect. Les mantras sont utilisés dans de nombreuses traditions à différentes fins. Ici, un mantra est simplement quelque chose que vous répétez pour aider à stabiliser votre attention.
+Dans l’exercice Ligne de Basse, chanter en même temps ne montre pas seulement que vous pouvez suivre la basse : cela aide aussi à maintenir votre attention sur elle. Cet exercice explore cet aspect. Les mantras sont utilisés dans de nombreuses traditions à différentes fins. Ici, un mantra est simplement quelque chose que vous répétez pour aider à stabiliser votre attention.
 
 Trouvez un objet sur lequel concentrer votre attention. Une bougie allumée est agréable, mais n’importe quel objet inanimé conviendra. Choisissez un mantra simple tel que « Je vais me concentrer sur l’objet. »
 

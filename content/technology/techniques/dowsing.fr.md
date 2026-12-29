@@ -8,7 +8,7 @@ Posez à votre inconscient des questions simples auxquelles il peut répondre pa
 
 Dans le cadre de ce livre, la Radiesthésie est une façon de poser à votre inconscient des questions auxquelles il peut répondre par oui ou par non et de le laisser influencer les petits mouvements de votre main. Un pendule rend ces mouvements plus faciles à voir. N’importe quel objet suspendu à un fil ou à une courte chaîne conviendra.
 
-Tenez le pendule et laissez-le pendre sans bouger. Commencez par poser des questions dont vous connaissez déjà la réponse, par exemple « Mon nom est-il [votre nom] ? » Observez si le pendule se met à bouger de manière constante pour indiquer « oui » et « non ». Une fois familiarisé avec ces réponses, expérimentez avec des questions simples sur vous-même et votre pratique.
+Tenez le pendule et laissez-le pendre sans bouger. Commencez par poser des questions dont vous connaissez déjà la réponse, par exemple « Mon nom est-il [votre nom] ? » Observez si le pendule se met à bouger de manière constante pour indiquer « oui » et « non ». Une fois familiarisé avec ces réponses, expérimentez avec des questions simples sur vous-même et votre pratique.
 
 Considérez chaque réponse comme une hypothèse plutôt que comme un fait. La valeur de la technique ne réside pas dans la démonstration de quoi que ce soit, mais dans la production d’idées que vous pouvez étudier par l’observation et une expérimentation plus poussée.
 
@@ -28,4 +28,4 @@ Ce n’est pas grave au début. N’essayez pas de déterminer exactement d’o�
 
 ### Les réponses sont incohérentes.
 
-N’essayez pas d’attribuer un sens à chaque mouvement. Revenez à des questions connues et voyez si les réponses s’améliorent avec le temps.
+N’essayez pas d’attribuer un sens à chaque mouvement. Revenez à des questions dont vous connaissez déjà les réponses et voyez si les réponses s’améliorent avec le temps.

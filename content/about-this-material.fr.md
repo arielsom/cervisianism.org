@@ -20,7 +20,7 @@ Distinguez ce que vous observez de la manière dont vous l’expliquez. Considé
 
 Certaines des applications et techniques présentées ici visent à agir sur la douleur et d’autres symptômes.
 
-Elles ne remplacent ni un diagnostic ni un traitement médical. Si vos symptômes vous préoccupent ou si vous ne savez pas ce qui les provoque, consultez un professionnel de santé.
+Elles ne remplacent ni un diagnostic médical ni un traitement. Si vos symptômes vous préoccupent ou si vous ne savez pas ce qui les provoque, consultez un professionnel de santé.
 
 ## Croyances
 
