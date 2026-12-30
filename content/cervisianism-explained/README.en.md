@@ -9,7 +9,7 @@ This essay explores the ideas and observations that gave rise to Cervisianism, t
 - [The emergence of new desires](#desires)
 - [Broadening the space of possibilities](#possibilities)
 - [Implications for individual and collective existence](#collective)
-- [Preliminary experimental results](#results)
+- [Preliminary results](#results)
 
 ## Engineering the mind {#engineering}
 
