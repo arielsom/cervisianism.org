@@ -1,23 +1,17 @@
-# L’expérience au sens large
+# Le cervisianisme expliqué
 
-La page d’accueil de ce site résume plusieurs années de travail et d’exploration en quelques phrases.
-
-Une grande partie du contenu de ce site peut être abordée indépendamment du reste. Vous pouvez vous intéresser à une application ou à une technique particulière sans vous intéresser particulièrement à la démarche plus large dans laquelle elle s’inscrit.
-
-Cet essai s’adresse à ceux qui souhaitent en savoir plus sur cette démarche. Il explore les idées et les observations qui ont donné naissance au cervisianisme, les liens entre elles et les possibilités qu’elles ouvrent.
-
-C’est le fil conducteur de tout le reste de ce site.
+Cet essai explore les idées et les observations qui ont donné naissance au cervisianisme, les liens entre elles et les possibilités qu’elles ouvrent.
 
 **Table des matières**
 
-- [Transformer l’instrument](#engineering)
+- [Transformer l’esprit](#engineering)
 - [L’ingénierie des exigences](#requirements)
 - [L’émergence de nouveaux désirs](#desires)
 - [Élargir le champ des possibles](#possibilities)
 - [Implications pour l’existence individuelle et collective](#collective)
-- [Premiers résultats expérimentaux](#results)
+- [Premiers résultats](#results)
 
-## Transformer l’instrument {#engineering}
+## Transformer l’esprit {#engineering}
 
 Nous sommes devenus remarquablement doués pour transformer les conditions de notre existence. Nous construisons des logements confortables, développons des moyens de transport, inventons de nouvelles formes de divertissement et élaborons des moyens de plus en plus sophistiqués de gagner et de dépenser de l’argent.
 
@@ -43,7 +37,7 @@ Pourtant, lorsqu’il s’agit de transformer notre propre existence, nous tenon
 
 Prenons le désir de manger du chocolat. Peut-être aimons-nous simplement le chocolat. Peut-être sommes-nous fatigués, nous ennuyons-nous ou cherchons-nous du réconfort. Manger du chocolat est une solution proposée, mais nous ne savons pas nécessairement à quel problème elle répond.
 
-Comprendre ce qui motive un désir ouvre un éventail de possibilités que nous n’aurions pas envisagées autrement. Manger du chocolat peut rester la meilleure option.
+Comprendre ce qui motive un désir ouvre un éventail de possibilités que nous n’aurions pas envisagées autrement. Nous pouvons toujours choisir de manger du chocolat, mais nous sommes désormais mieux à même de faire ce choix.
 
 ```mermaid
 flowchart TD
@@ -81,23 +75,29 @@ Nous pouvons voir ce désir comme une incitation de l’esprit à mettre en œuv
 
 Plutôt que de faire appel à notre volonté pour résister au désir, nous pouvons explorer le besoin sous-jacent et tenter d’y répondre. Si nous y parvenons, nous pouvons constater que le désir s’atténue. Nous ne sommes pas devenus plus habiles à y résister. Nous le ressentons simplement moins.
 
-J’étais autrefois fumeur occasionnel, en prenant soin de ne pas devenir fumeur régulier. Après avoir commencé à pratiquer le yoga, j’ai constaté que mon désir de fumer avait pratiquement disparu. Ce n’était pas un objectif que je m’étais fixé.
+Autrefois, je fumais presque tous les jours. Craignant de développer une dépendance, je m’arrêtais de temps en temps pendant quelques semaines pour m’assurer que j’en étais encore capable.
+
+À peu près à l’époque où j’ai commencé à pratiquer le yoga, j’ai progressivement cessé d’attendre avec impatience la cigarette de fin de journée. J’apprécie toujours une cigarette de temps en temps, peut-être une fois par mois, comme je pourrais apprécier une petite gourmandise occasionnelle. Mais je ne passe plus de temps à anticiper ce plaisir.
+
+Il est possible que la pratique du yoga ait répondu à un besoin qui motivait mon désir de fumer, bien que d’autres facteurs aient pu intervenir. Quoi qu’il en soit, ce n’était pas une transformation que je cherchais à réaliser.
 
 ### Libérer de la bande passante
 
-Mais il existe un autre phénomène, peut-être plus intéressant encore.
+Nous disposons d’une bande passante limitée dans nos vies. Il n’y a que vingt-quatre heures dans une journée, et notre attention, notre énergie et nos ressources matérielles sont limitées. Tout ce que nous faisons a un coût d’opportunité.
 
-Une façon de modéliser ce phénomène consiste à considérer que l’esprit dispose d’une bande passante limitée pour percevoir nos désirs et agir en conséquence. À mesure que certaines sollicitations récurrentes de cette bande passante diminuent, d’autres désirs peuvent devenir perceptibles ou émerger. La question reste ouverte de savoir si ces désirs étaient déjà présents mais à peine perceptibles, ou si l’esprit ne les avait pas encore formulés.
+À mesure que nous répondons plus durablement à certains de nos besoins récurrents, nous pouvons disposer de davantage de temps, d’énergie et d’attention pour d’autres activités.
+
+Cela ne nous permet pas nécessairement seulement de poursuivre d’autres choses que nous désirions déjà. D’autres désirs peuvent devenir perceptibles ou émerger.
+
+Dans ma propre expérience, certains de mes désirs existants se sont atténués, tandis que d’autres ont émergé ou se sont considérablement renforcés. La question reste ouverte de savoir si ces désirs émergents étaient déjà présents mais à peine perceptibles, ou si l’esprit ne les avait pas encore formulés.
 
 ![Figure 4](figure-4.fr.svg){width=85%}
 
-*Illustration de l’hypothèse de la bande passante. Les proportions sont arbitraires. Nous ne savons pas si la bande passante totale disponible est fixe ou si elle peut elle-même évoluer.*
-
-En développant et en expérimentant des techniques pour transformer mon esprit, j’ai rencontré quelque chose que je n’avais pas anticipé. Non seulement certains de mes désirs existants se sont atténués, mais d’autres ont émergé ou se sont considérablement renforcés.
+*Illustration de l’hypothèse de la bande passante. La bande passante représente ici plusieurs ressources différentes, et les proportions sont arbitraires. Certaines de ces ressources peuvent elles-mêmes évoluer.*
 
 ### Découvrir des sources de joie
 
-J’ai également commencé à découvrir des sources de joie assez inattendues. Ramasser un déchet dans la rue et le jeter à la poubelle, par exemple, peut me procurer un étonnant regain de bien-être psychologique. Je n’aurais pas pensé à faire cela pour améliorer mon expérience de l’existence. Pour le découvrir, il m’a fallu prêter attention à des inclinations subtiles, agir en conséquence et observer les résultats.
+J’ai également commencé à découvrir des sources de joie assez inattendues. Ramasser un déchet dans la rue et le jeter à la poubelle, par exemple, peut me procurer un étonnant regain de bien-être psychologique. Je n’aurais pas pensé à faire cela pour améliorer mon expérience de l’existence. Je l’ai découvert en remarquant de faibles impulsions à faire certaines choses, en agissant en conséquence et en observant comment je me sentais ensuite.
 
 Une autre découverte intéressante concerne la façon dont les effets de nos actions s’accumulent.
 
@@ -107,7 +107,7 @@ La première bouchée de chocolat peut procurer un plaisir considérable. À mes
 
 *Profils de récompense illustratifs. Les surfaces colorées représentent la récompense ressentie cumulée, à supposer qu’elle puisse être représentée et intégrée dans le temps de manière pertinente.*
 
-Travailler sur ce projet en est un exemple. Cela me procure beaucoup de joie, et cette joie ne semble pas être compensée par une aversion croissante pour l’activité elle-même. Ma principale difficulté consiste à faire de la place aux autres choses qui comptent aussi dans ma vie.
+Travailler sur ce projet en est un exemple. Cela me procure beaucoup de joie, et cette joie ne semble pas être compensée par une aversion croissante pour l’activité elle-même. J’y consacrerais volontiers davantage de temps, mais d’autres choses dans ma vie requièrent également mon temps et mon attention.
 
 En développant notre sensibilité à ces différents effets, nous pouvons découvrir des façons d’enrichir notre expérience de l’existence que nous aurions auparavant négligées.
 
@@ -117,7 +117,7 @@ Ce qui est intéressant, c’est la possibilité qu’en transformant notre espr
 
 Nous pouvons nous découvrir le désir de faire des choses que nous n’aurions auparavant jamais songé à entreprendre.
 
-Je ne sais pas pourquoi ces transformations se sont produites en moi. Mais étant donné à quel point elles ont été positives pour moi, et les bénéfices potentiels au-delà de ma propre expérience, je pense qu’il vaut vraiment la peine d’étudier dans quelles circonstances et chez qui des transformations similaires peuvent se produire.
+Étant donné à quel point ces transformations ont été positives pour moi, et dans quelle mesure l’évolution de nos aspirations et de nos comportements peut aussi bénéficier à notre entourage, je pense qu’il vaut vraiment la peine d’étudier dans quelles circonstances et chez qui des transformations similaires peuvent se produire.
 
 ## Élargir le champ des possibles {#possibilities}
 
@@ -151,25 +151,23 @@ Nous ne savons pas jusqu’où cela peut nous mener. C’est en partie ce qui re
 
 ## Implications pour l’existence individuelle et collective {#collective}
 
-Une grande partie de ce que nous faisons collectivement est motivée par ce que nous voulons individuellement. Notre économie, nos institutions et notre environnement physique sont façonnés dans une large mesure par les aspirations des personnes qui les habitent.
-
 Si nos aspirations peuvent évoluer considérablement, cela ouvre des possibilités intéressantes pour notre existence collective.
 
 Prenons notre rapport à l’environnement. Une grande partie des efforts pour le préserver consiste à chercher à concilier ce que les gens veulent avec ce que l’environnement peut supporter. Nous développons des technologies plus efficaces, introduisons des réglementations et encourageons les gens à faire preuve de retenue. Ce sont des démarches importantes.
 
 Mais il existe une autre piste qui mérite d’être explorée : que se passe-t-il si ce que les gens veulent évolue ?
 
-Si nous découvrons des façons de plus en plus gratifiantes de faire l’expérience de l’existence qui se trouvent nécessiter moins de ressources matérielles, réduire notre consommation ne se fait pas nécessairement au détriment de notre qualité de vie. Nous pourrions nous retrouver à consommer moins tout en vivant davantage.
+Si nous découvrons des façons de plus en plus gratifiantes de faire l’expérience de l’existence qui se trouvent nécessiter moins de ressources matérielles, réduire notre consommation ne se fait pas nécessairement au détriment de notre qualité de vie. Nous pourrions nous retrouver à consommer moins tout en menant des vies plus épanouissantes.
 
-Et si certaines des activités que nous trouvons de plus en plus gratifiantes se trouvent bénéficier aux autres ou à l’environnement dans lequel nous vivons, les implications deviennent encore plus intéressantes.
+Mais réduire notre impact négatif sur le monde qui nous entoure n’est qu’une partie de la question. Nous retirons déjà de la joie de nombreuses activités qui bénéficient aux autres ou à l’environnement dans lequel nous vivons. Et si nous pouvions considérablement accroître la place qu’occupent ces activités dans nos vies ?
 
-Considérons les ressources considérables que nous investissons pour nous protéger les uns des autres. Une société dans laquelle les gens peuvent se faire confiance offre à ses habitants des possibilités et des libertés difficiles à obtenir individuellement, quelle que soit leur richesse.
+Nous pouvons retirer de la joie de la poursuite de nos aspirations individuelles tout en contribuant au développement d’un monde dans lequel nous pouvons nous-mêmes mener des vies plus épanouissantes.
 
-Notre intérêt individuel et notre intérêt collectif ne sont pas nécessairement opposés. Une partie du défi consiste à découvrir des façons de poursuivre le premier qui contribuent également au second.
+Une piste d’exploration particulièrement intéressante consiste donc à examiner dans quelle mesure nous pouvons réduire les conflits entre nos aspirations individuelles et nos besoins collectifs, à la fois en tant qu’espèce et en tant que partie d’un écosystème plus vaste.
 
 Il y a toutefois des limites à ce que nous pouvons accomplir par le seul développement individuel.
 
-Je me trouve de plus en plus indifférent à de nombreux rituels de notre société de consommation. Mais j’ai toujours beaucoup de plaisir à partager des moments avec mes amis et ma famille. Beaucoup de façons dont nous organisons ces moments tournent autour de la consommation. Et si les personnes qui me sont chères apprécient ces activités, j’y participe volontiers.
+Je me trouve de plus en plus indifférent à de nombreuses formes de loisirs qui tournent autour de la consommation. Mais j’ai toujours beaucoup de plaisir à partager des moments avec mes amis et ma famille. Si les personnes qui me sont chères apprécient ces activités, j’y participe parce que j’apprécie le temps que nous passons ensemble, plutôt que pour l’activité elle-même.
 
 Par ailleurs, ce que nous faisons répond rarement à un seul besoin. Des vacances en famille, par exemple, peuvent satisfaire simultanément notre besoin de passer du temps ensemble, notre soif de découverte, notre désir de nous évader du quotidien, notre besoin de reconnaissance sociale et notre désir de remédier à l’ennui. Les différents membres de la famille peuvent avoir des raisons très différentes de vouloir partir en vacances.
 
@@ -181,7 +179,7 @@ Il existe donc une relation réciproque entre le développement individuel et le
 
 La culture dans laquelle nous vivons influence nos aspirations, ce que nous apprenons à faire et les possibilités qui s’offrent à nous. À mesure que nos aspirations et nos comportements individuels évoluent, nous pouvons contribuer à l’évolution de cette culture. Et à mesure que la culture évolue, elle peut ouvrir de nouvelles possibilités de développement individuel.
 
-Nous pouvons donc envisager un processus dans lequel le développement individuel et le développement collectif se renforcent mutuellement.
+Le développement individuel et le développement collectif peuvent ainsi se renforcer mutuellement.
 
 ![Figure 7](figure-7.fr.svg){width=85%}
 
@@ -189,9 +187,9 @@ Une grande partie de notre réflexion sur l’avenir consiste à chercher commen
 
 Qu’est-ce qui devient possible si nous intégrons l’évolution des personnes elles-mêmes à notre réflexion sur l’avenir ?
 
-## Premiers résultats expérimentaux {#results}
+## Premiers résultats {#results}
 
-Les idées présentées ici n’ont pas précédé le développement de la technologie. Elles ont émergé au cours de plusieurs années d’expérimentation sur mon propre esprit.
+Les idées présentées ici n’ont pas précédé le développement de la technologie. Elles ont émergé au fil de plusieurs années de lectures, de réflexion, d’observation des personnes qui m’entourent et d’expérimentation de techniques, seul et avec d’autres.
 
 Une grande partie de cette expérimentation était initialement motivée par des objectifs assez ordinaires. Je voulais répondre à certaines difficultés dans ma vie et améliorer mon expérience de l’existence. J’ai développé des techniques, les ai expérimentées, adaptées et ai conservé ce que je trouvais utile.
 
@@ -211,10 +209,10 @@ Ces observations proviennent principalement d’expériences menées sur un seul
 
 Elles nous renseignent tout aussi peu sur ce qui pourrait se passer si plusieurs personnes s’engageaient dans cette démarche et s’appuyaient sur les découvertes les unes des autres.
 
-La technologie est encore rudimentaire. Certaines techniques sont relativement faciles à décrire et à expérimenter. D’autres nécessitent des capacités qui prennent du temps à se développer, et je ne sais pas encore enseigner certaines des choses que j’ai appris à faire avec mon esprit. Développer la technologie consiste donc non seulement à découvrir ce qui peut être fait, mais aussi à trouver comment le rendre accessible à d’autres.
+La technologie est encore rudimentaire. Certaines techniques sont relativement faciles à décrire et à expérimenter. D’autres nécessitent des capacités qui prennent du temps à se développer, et je cherche encore comment enseigner certaines des choses que j’ai appris à faire avec mon esprit. Développer la technologie consiste donc non seulement à découvrir ce qui peut être fait, mais aussi à trouver comment le rendre accessible à d’autres.
 
 Mais nous disposons maintenant de quelque chose pour commencer à explorer ces questions : un ensemble de techniques, une certaine expérience de leur utilisation, une méthodologie pour les expérimenter et une compréhension croissante de ce que nous pourrions vouloir explorer.
 
 Nous n’avons pas besoin d’attendre les réponses aux questions plus larges pour avancer. Développer des techniques utiles vaut la peine en soi. Découvrir de nouvelles façons d’enrichir notre existence individuelle vaut la peine en soi. Et explorer ce que nous pouvons accomplir ensemble ouvre un champ de possibilités supplémentaire. Les progrès dans chacune de ces démarches peuvent éclairer les autres et y contribuer.
 
-Le cervisianisme est une tentative de faire sortir cette expérience des limites de l’esprit d’une seule personne.
+Le cervisianisme est une tentative de donner forme et structure à cette démarche, de permettre à d’autres de bénéficier de ce qui a été développé jusqu’ici et d’ouvrir la possibilité de poursuivre ce développement ensemble.
