@@ -1,23 +1,17 @@
-# The broader experiment
+# Cervisianism explained
 
-The homepage of this website compresses several years of work and exploration into a few short sentences.
-
-Much of the material on this website can be approached independently. You may be interested in a particular application or technique without being particularly interested in the broader endeavour of which it is a part.
-
-This essay is for those who are curious about that broader endeavour. It explores the ideas and observations that gave rise to Cervisianism, the connections between them, and the possibilities they open up.
-
-It is the thread that runs through everything else on this website.
+This essay explores the ideas and observations that gave rise to Cervisianism, the connections between them, and the possibilities they open up.
 
 **Table of contents**
 
-- [Engineering the instrument](#engineering)
+- [Engineering the mind](#engineering)
 - [Requirements engineering](#requirements)
 - [The emergence of new desires](#desires)
 - [Broadening the space of possibilities](#possibilities)
 - [Implications for individual and collective existence](#collective)
 - [Preliminary experimental results](#results)
 
-## Engineering the instrument {#engineering}
+## Engineering the mind {#engineering}
 
 We have become remarkably good at engineering the conditions of our existence. We build comfortable homes, develop means of transportation, invent new forms of entertainment and devise increasingly sophisticated ways of earning and spending money.
 
@@ -44,7 +38,7 @@ Yet when engineering our own existence, we often take our requirements for grant
 
 Consider the desire to eat chocolate. Perhaps we simply enjoy chocolate. Perhaps we are tired, bored, or looking for comfort. Eating chocolate is a proposed solution, but we don't necessarily know what problem it is a solution to.
 
-Understanding what drives a desire opens up a range of possibilities that we would otherwise not consider. Eating chocolate may still be the best option.
+Understanding what drives a desire opens up a range of possibilities that we would otherwise not consider. We may still choose to eat chocolate, but we are now in a better position to make that choice.
 
 ```mermaid
 flowchart TD
@@ -83,24 +77,30 @@ We can view the desire as the mind prompting us to implement a learned strategy 
 
 Rather than using willpower to resist the desire, we can investigate and attempt to address the underlying need. If we succeed, we may find that the desire subsides. We haven't become better at resisting it. We simply experience it less.
 
-I used to be an occasional smoker, carefully avoiding becoming a regular one. After taking up yoga, I noticed that my desire to smoke more or less disappeared. This wasn't something I had set out to achieve.
+I used to smoke almost every day. Concerned about developing an addiction, I would occasionally stop for a few weeks to make sure I could still do so.
+
+Around the time I took up yoga, I gradually stopped looking forward to a cigarette at the end of the day. I still enjoy the occasional cigarette, perhaps once a month, much as I would enjoy an occasional treat. But I no longer spend time looking forward to it.
+
+It is possible that practising yoga addressed a need that had been driving my desire to smoke, although something else may have been at play. In any case, this wasn't a transformation I had set out to achieve.
 
 ### Freeing up bandwidth
 
-But there is another, perhaps more interesting, phenomenon.
+We have limited bandwidth in our lives. There are only twenty-four hours in a day, and our attention, energy and material resources are limited. Everything we do has an opportunity cost.
 
-One way of modelling this phenomenon is to think of the mind as having limited bandwidth for perceiving our desires and acting upon them. As some of the recurring demands on that bandwidth diminish, other desires may become apparent or emerge. Whether these desires were already present but barely perceptible, or whether they had not yet been formulated by the mind, is an open question.
+As some of our recurring needs are addressed more durably, we may find ourselves with more time, energy and attention available for other pursuits.
+
+This may not simply allow us to pursue other things we already wanted. Other desires may become apparent or emerge.
+
+In my own experience, some of my existing desires have diminished, while others have emerged or become considerably stronger. Whether these emerging desires were already present but barely perceptible, or whether they had not yet been formulated by the mind, is an open question.
 
 <!-- Figure 4: bandwidth hypothesis -->
 ![Figure 4](figure-4.en.svg){width=85%}
 
-*Illustration of the bandwidth hypothesis. The proportions are arbitrary. We do not know whether the total available bandwidth is fixed or whether it can itself evolve.*
-
-In developing and experimenting with techniques for engineering my mind, I encountered something I hadn't anticipated. Not only did some of my existing desires diminish, but other desires emerged or became considerably stronger.
+*Illustration of the bandwidth hypothesis. Bandwidth here represents several different resources, and the proportions are arbitrary. Some of these resources may themselves evolve.*
 
 ### Discovering sources of joy
 
-I also started discovering rather unexpected sources of joy. Picking up a piece of litter in the street and putting it in a bin, for instance, can give me a surprising psychological boost. This isn't something I would have thought of doing to improve my experience of existence. Discovering it required paying attention to subtle inclinations, acting upon them and observing the results.
+I also started discovering rather unexpected sources of joy. Picking up a piece of litter in the street and putting it in a bin, for instance, can give me a surprising psychological boost. This isn't something I would have thought of doing to improve my experience of existence. I discovered it by noticing faint impulses to do things, acting on them and observing how I felt afterwards.
 
 Another interesting discovery concerns the way the effects of our actions accumulate.
 
@@ -111,7 +111,7 @@ The first bite of chocolate can provide considerable pleasure. As we continue ea
 
 *Illustrative reward profiles. The shaded areas represent accumulated experienced reward, assuming it can be meaningfully represented and integrated over time.*
 
-Working on this very project is an example. It gives me considerable joy, and that joy doesn't seem to be offset by a growing aversion to the activity itself. My main difficulty is making room for the other things in my life that also matter to me.
+Working on this very project is an example. It gives me considerable joy, and that joy doesn't seem to be offset by a growing aversion to the activity itself. I would happily devote more time to it, but there are other things in my life that also require my time and attention.
 
 As we develop our sensitivity to these different effects, we can discover ways of enriching our experience of existence that we would previously have overlooked.
 
@@ -121,7 +121,7 @@ What is interesting is the possibility that, by engineering our minds and explor
 
 We may find ourselves wanting to do things that we would previously never have thought of pursuing.
 
-I don't know why these transformations occurred in me. But given how positive they have been for me, and the potential benefits beyond my own experience, I think it is well worth investigating under what circumstances and in whom similar transformations can occur.
+Given how positive these transformations have been for me, and how changes in our aspirations and behaviour can also benefit those around us, I think it is well worth investigating under what circumstances and in whom similar transformations can occur.
 
 ## Broadening the space of possibilities {#possibilities}
 
@@ -155,25 +155,23 @@ We don't know how far this can take us. That is part of what makes it interestin
 
 ## Implications for individual and collective existence {#collective}
 
-Much of what we do collectively is driven by what we want individually. Our economy, our institutions and our physical environment are shaped to a considerable extent by the aspirations of the people who inhabit them.
-
 If our aspirations can evolve substantially, this opens up some interesting possibilities for our collective existence.
 
 Consider our relationship with the environment. Much of the effort to preserve it involves trying to reconcile what people want with what the environment can sustain. We develop more efficient technologies, introduce regulations and encourage people to exercise restraint. These are important endeavours.
 
 But there is another avenue worth exploring: what happens if what people want evolves?
 
-If we discover increasingly rewarding ways of experiencing existence that happen to require fewer material resources, reducing our consumption need not come at the expense of our quality of life. We may find ourselves consuming less while experiencing more.
+If we discover increasingly rewarding ways of experiencing existence that happen to require fewer material resources, reducing our consumption need not come at the expense of our quality of life. We may find ourselves consuming less while leading more fulfilling lives.
 
-And if some of the activities we find increasingly rewarding happen to benefit others, or the environment in which we live, the implications become more interesting still.
+But reducing our negative impact on the world around us is only part of the picture. We already derive joy from many activities that benefit others or the environment in which we live. What if we could considerably expand the place such activities occupy in our lives?
 
-Consider the considerable resources we invest in protecting ourselves from one another. A society in which people can trust one another offers its inhabitants opportunities and freedoms that are difficult to obtain individually, however wealthy they may be.
+We can derive joy from pursuing our individual aspirations, while contributing to the development of a world in which we ourselves can lead more fulfilling lives.
 
-Our individual interest and our collective interest are not necessarily in opposition. Part of the challenge is discovering ways of pursuing the former that also contribute to the latter.
+One particularly interesting avenue for exploration is therefore the extent to which we can reduce the conflict between our individual aspirations and our collective needs, both as a species and as part of a larger ecosystem.
 
 There are, however, limits to what we can achieve through individual development alone.
 
-I find myself increasingly indifferent to many of the rituals of our consumer society. But I still very much enjoy sharing moments with friends and family. Many of the ways in which we organise those moments revolve around consumption. And if the people I care about enjoy these activities, I am quite happy to participate.
+I find myself increasingly indifferent to many of the forms of leisure that revolve around consumption. But I still very much enjoy sharing moments with friends and family. If the people I care about enjoy these activities, I participate because I value the time we spend together, rather than for the activity itself.
 
 Furthermore, the things we do seldom address a single need. A family holiday, for instance, may simultaneously satisfy our need to spend time together, our appetite for discovery, our desire to escape from everyday life, our need for social recognition and our desire to relieve boredom. Different members of the family may have quite different reasons for wanting to go on holiday.
 
@@ -185,7 +183,7 @@ There is therefore a reciprocal relationship between individual and collective d
 
 The culture in which we live influences what we aspire to, what we learn to do, and what opportunities are available to us. As our individual aspirations and behaviour evolve, we can contribute to the evolution of that culture. And as the culture evolves, it can open up new possibilities for individual development.
 
-We can therefore envisage a process in which individual and collective development reinforce one another.
+Individual and collective development can thus reinforce one another.
 
 <!-- Figure 7: interacting levels -->
 ![Figure 7](figure-7.en.svg){width=85%}
@@ -194,9 +192,9 @@ Much of our thinking about the future consists of trying to work out how people 
 
 What becomes possible if we include the evolution of the people themselves in our thinking about the future?
 
-## Preliminary experimental results {#results}
+## Preliminary results {#results}
 
-The ideas presented here did not precede the development of the technology. They emerged over several years of experimenting with my own mind.
+The ideas presented here did not precede the development of the technology. They emerged over several years of reading, reflection, observation of the people around me, and experimentation with techniques, both on my own and with others.
 
 Much of that experimentation was initially driven by fairly mundane objectives. I wanted to address particular difficulties in my life and improve my experience of existence. I developed techniques, experimented with them, adapted them and kept what I found useful.
 
@@ -216,10 +214,10 @@ These are observations drawn primarily from experimenting with one mind: my own.
 
 Nor do they tell us much about what might happen if a number of people were to engage in this endeavour and build upon one another's discoveries.
 
-The technology is still rudimentary. Some of the techniques are relatively easy to describe and experiment with. Others require capabilities that take time to develop, and some of the things I have learned to do with my mind I do not yet know how to teach. Developing the technology therefore involves not only discovering what can be done, but also working out how to make it accessible to others.
+The technology is still rudimentary. Some of the techniques are relatively easy to describe and experiment with. Others require capabilities that take time to develop, and some of the things I have learned to do with my mind I am still working out how to teach. Developing the technology therefore involves not only discovering what can be done, but also working out how to make it accessible to others.
 
 But we now have something with which to start exploring these questions: a collection of techniques, some experience in using them, a methodology for experimenting with them, and a growing understanding of what we might want to investigate.
 
 We need not wait for answers to the broader questions to make progress. Developing useful techniques is worthwhile in its own right. Discovering new ways of enriching our individual existence is worthwhile in its own right. And exploring what we can achieve together opens up a further space of possibilities. Progress in each of these endeavours can inform and contribute to the others.
 
-Cervisianism is an attempt to take this experiment beyond the confines of one person's mind.
+Cervisianism is an attempt to give shape and structure to this endeavour, to enable others to benefit from what has been developed so far, and to open up the possibility of developing it together.
