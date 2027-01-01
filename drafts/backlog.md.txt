@@ -1,0 +1,68 @@
+
+# Cervisianism — Deferred conceptual and editorial review
+
+## Purpose
+
+Revisit the definition, scope and articulation of Cervisianism once the Origins, Strategy, Applications and Technology texts have been developed.
+
+Do not attempt to resolve these questions prematurely. Use the development of those texts to inform the review.
+
+## 1. Identity of Cervisianism
+
+- [ ] Clarify what Cervisianism actually is: a project, an emerging discipline, a cultural experiment, a potential movement, or something else.
+- [ ] Distinguish what Cervisianism is today from what it might become.
+- [ ] Ensure that Cervisianism has a coherent identity beyond being an umbrella for a collection of ideas, techniques and interests.
+- [ ] Clarify what it means to participate in Cervisianism.
+
+## 2. Direction and design goals
+
+- [ ] Review the overarching ambition: **recreate a path for human growth that doesn't jeopardise our future.**
+- [ ] Develop the articulation between individual, collective and ecosystem development.
+- [ ] Explain how these three directions, as currently understood and pursued, are in tension, and how reducing that tension informs the development of Cervisianism.
+- [ ] Distinguish a design goal that guides exploration and resource allocation from a predetermined outcome.
+- [ ] Preserve the independent value of practical applications, even if the broader hypotheses prove misguided or unfeasible.
+- [ ] Develop the notion of positive contributions to ecosystem development, beyond reducing environmental damage and restoring what has been lost.
+
+## 3. Architecture and terminology
+
+- [ ] Clarify the relationships between Cervisianism, mind engineering, technology, practice, applications and cultural experimentation.
+- [ ] Review the terminology used to describe these different elements.
+- [ ] Determine how the concept of Mind-Fu — originally conceived as a martial art for the mind — fits into this architecture.
+
+**Decision already made:** Mind-Fu does not need to retain a separate identity. Its underlying concepts and practices can be integrated into Cervisianism.
+
+## 4. Participation and collective development
+
+- [ ] Distinguish users of practical applications, people interested in the broader exploration, and active contributors.
+- [ ] Clarify what people actually do when they participate in Cervisianism beyond using its technology.
+- [ ] Explore how individual development and collective experimentation can inform one another.
+- [ ] Apply the project's own design principles to its development: make participation intrinsically attractive rather than relying on moral obligation.
+- [ ] Avoid treating application users as prospective recruits to a movement.
+
+## 5. Scope and boundaries
+
+- [ ] Clarify the criteria for deciding which capabilities, technologies and avenues of exploration are worth pursuing.
+- [ ] Articulate religious compatibility as a deliberate design choice.
+- [ ] Distinguish the development of self-knowledge from the development or dissemination of belief systems.
+- [ ] Ensure that participation does not require adopting a particular worldview or subscribing to all the broader ambitions of Cervisianism.
+
+**Current scope decision:** Developing a belief system is outside the scope of Cervisianism.
+
+## 6. Review of existing publications
+
+Once the above questions have been addressed:
+
+- [ ] Review *Cervisianism explained* in light of the clarified design goals, scope and architecture.
+- [ ] Revisit the treatment of collective development and its relationship with individual development.
+- [ ] Review the homepage to ensure that it accurately conveys the identity and ambitions of Cervisianism.
+- [ ] Check consistency across Origins, Strategy, Applications, Technology and the existing publications.
+- [ ] Harmonise terminology across languages.
+
+## Proposed order of work
+
+1. Finish and publish Origins.
+2. Develop Strategy.
+3. Develop the Applications and Technology texts.
+4. Return to this backlog.
+5. Refine the definition and architecture of Cervisianism.
+6. Review and synchronise the publications.
