@@ -55,7 +55,7 @@ Je n’avais pas de résultat concret particulier à produire. Certaines pistes 
 
 L’une des difficultés de ce type d’exploration tient au degré de fragmentation de nos connaissances. Nous avons accumulé une quantité extraordinaire de connaissances, mais nous nous sommes aussi de plus en plus spécialisés, tant dans ce que nous savons que dans ce que nous faisons. Il semble y avoir relativement peu de place pour les personnes qui souhaitent intégrer des connaissances issues de différents domaines.
 
-Les questions qui m’intéressaient relevaient de plusieurs disciplines. Plutôt que de chercher à trouver ma place dans l’une d’elles, je me suis attaché à puiser dans différents domaines et à travailler sur la synthèse.
+Les questions qui m’intéressaient relevaient de plusieurs disciplines. Plutôt que de chercher à trouver ma place dans l’une de ces disciplines, j’ai puisé dans chacune ce qui m’intéressait pour construire ma propre synthèse.
 
 Au fil du temps, j’ai acquis une meilleure compréhension des problèmes que j’explorais et des ressources disponibles. Je cherchais de plus en plus souvent des choses que je ne trouvais pas, ou pas sous une forme qui me convenait. J’ai donc commencé à les développer moi-même.
 
@@ -89,7 +89,7 @@ En parallèle, je continuais à explorer les questions plus larges qui avaient m
 
 En 2026, j’ai commencé à élaborer une description plus complète des modèles et des techniques que j’avais développés, sous le nom de Mind-Fu. L’idée était de développer quelque chose qui s’apparente à un art martial, mais pour l’esprit.
 
-Il est vite apparu que j’essayais d’aborder trop de sujets à la fois dans la documentation. J’ai donc décidé de développer plutôt une série de documents, chacun consacré à un problème pratique précis.
+Il est vite apparu que j’essayais d’aborder trop de sujets à la fois dans la documentation. J’ai donc décidé de développer plutôt une série d’applications, chacune répondant à un problème pratique précis.
 
 Le premier, *Soulager la douleur liée au stress*, s’appuyait largement sur ma propre expérience et sur ce que j’avais appris en travaillant avec d’autres personnes.
 
