@@ -6,6 +6,7 @@ Use the specified translations consistently. **Required** means the translation 
 
 | English | Français | Español | Usage | Notes |
 |---|---|---|---|---|
+| project | projet | proyecto | Preferred | Standard term for Cervisianism in current publications; avoid alternating with endeavour |
 | Module | module | módulo | Preferred | Use for a functional unit of the mind |
 | Signal | signal | señal | Preferred | Information noticed by a module |
 | Backlog | Backlog | Backlog | Required | Keep the software metaphor and capitalization |
