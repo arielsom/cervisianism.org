@@ -91,7 +91,7 @@ En 2026, j’ai commencé à élaborer une description plus complète des modèl
 
 Il est vite apparu que j’essayais d’aborder trop de sujets à la fois dans la documentation. J’ai donc décidé de développer plutôt une série de documents, chacun consacré à un problème pratique précis.
 
-Le premier, *Soulager les douleurs liées au stress*, s’appuyait largement sur ma propre expérience et sur ce que j’avais appris en travaillant avec d’autres personnes.
+Le premier, *Soulager la douleur liée au stress*, s’appuyait largement sur ma propre expérience et sur ce que j’avais appris en travaillant avec d’autres personnes.
 
 J’ai commencé à travailler sur une deuxième application, consacrée cette fois à la résistance intérieure : ces situations dans lesquelles nous savons ce que nous voulons faire, mais constatons que nous résistons à l’idée de le faire.
 
