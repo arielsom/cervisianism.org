@@ -13,6 +13,26 @@
 - Address the reader consistently in the singular. Avoid gendered assumptions about the reader.
 - Prefer plain, concrete language and short sentences when the source permits it.
 
+## International readability and translatability
+
+Cervisianism is written for an international audience, including readers for whom the language of publication is not their native language.
+
+- Prefer direct expressions, explicit logical relationships and widely understood vocabulary.
+- Avoid idiomatic expressions and culturally specific references where they add little to the meaning.
+- Avoid unnecessarily complex sentence constructions.
+- Prefer formulations that can be translated naturally without substantial reinterpretation.
+- Retain informal language, humour and metaphors where they serve a deliberate purpose.
+- Preserve conceptual precision and the author's voice. Linguistic accessibility should not come at the expense of the sophistication of the ideas.
+- Apply these principles to all publication languages, not only English.
+- Treat translation difficulties as potential indicators of ambiguity or unnecessary complexity in the original text. Flag such cases rather than silently changing the meaning.
+
+## Terminological consistency
+
+- Prefer familiar, accessible terminology where it adequately conveys the intended meaning.
+- Avoid introducing distinctions in vocabulary unless they serve a conceptual purpose.
+- Use *project* as the standard term for Cervisianism in current publications, rather than alternating between *project* and *endeavour*.
+- Distinguish concepts, practices, technologies and applications from the documents that describe them.
+
 ## French
 
 - Use contemporary international French.
