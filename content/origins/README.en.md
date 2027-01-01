@@ -55,7 +55,7 @@ There was no particular deliverable in mind. Some avenues of exploration yielded
 
 One difficulty with this kind of exploration is the degree of fragmentation of our knowledge. We have accumulated an extraordinary amount of knowledge, but we have also become increasingly specialised, both in what we know and in what we do. There seems to be relatively little space for people interested in integrating knowledge from different fields.
 
-The questions I was interested in cut across several disciplines. Rather than trying to find my place within one of them, I focused on drawing from different fields and working on the synthesis.
+The questions I was interested in cut across several disciplines. Rather than trying to find my place within one of them, I drew what I found of interest from each of them to build my own synthesis.
 
 Over time, I developed a better understanding of both the problems I was exploring and the resources available. Increasingly, I was looking for things I couldn't find, or couldn't find in a form that suited me. So I started building them myself.
 
@@ -89,7 +89,7 @@ In parallel, I continued exploring the broader questions that had prompted the w
 
 In 2026, I started putting together a more comprehensive description of the models and techniques I had developed, under the name Mind-Fu. The idea was to develop something akin to a martial art, but for the mind.
 
-It soon became apparent that I was trying to address too many subjects at once in the documentation. I decided instead to develop a series of documents, each addressing a specific practical problem.
+It soon became apparent that I was trying to address too many subjects at once in the documentation. I decided instead to develop a series of applications, each addressing a specific practical problem.
 
 The first of these, *Relieve Stress-Related Pain*, drew extensively on my own experience and on what I had learnt working with others.
 
